@@ -22,6 +22,7 @@
 | `examples/` | 决赛候选 MP4、决赛运行摘要和 V58 开发对照摘要 |
 | `environment/` | 自包含离线构建依赖 `final_dependencies.zip` 及校验清单 |
 | `runtime/` | 两份运行 ZIP、resident `release_manifest`，以及原始入口/集成清单/运行模板 |
+| `runtime/split/` | 两份运行 ZIP 的拆分上传包及 `manifest.json`；`run.py` 会按 part 顺序重组并校验原 SHA256 |
 | `source/` | 完整原生源码快照、九齿算子、补丁和 V56 AdaLN 实验源码 |
 | `tools/` | 保持原字节的 InfiniLM FL2VA 视频比较脚本 |
 | `submission_manifest.json` | 除自身外的全部交付文件路径、字节数和 SHA256，以及运行与验收状态 |

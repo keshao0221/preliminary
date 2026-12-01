@@ -1,0 +1,1 @@
+Upload this directory's part files to the platform input/runtime directory together with run.py and Golde33443.jpg. run.py recognizes files named <original-zip>.part001...partNNN, concatenates them in name order, and verifies the original SHA256 before use. Do not rename the parts or upload only a subset.

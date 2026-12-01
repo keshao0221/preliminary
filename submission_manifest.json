@@ -123,8 +123,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8786,
-      "sha256": "8fad54c2a941b1e9c86b661cdc64eda9a630cd490660687d1c3d91b5c59fd57a"
+      "bytes": 8919,
+      "sha256": "bcd656e54c80a9c34c345170073dd79e53b22e2f473bfc5a7e7d985601e3a1f6"
     },
     {
       "path": "reproduce.sh",
@@ -170,6 +170,41 @@
       "path": "runtime/runtime_template.zip",
       "bytes": 1007213,
       "sha256": "593fd504aa9b887e3121a29e1f30c848e0122c80128b95739f70c5d423fe95d1"
+    },
+    {
+      "path": "runtime/split/manifest.json",
+      "bytes": 1857,
+      "sha256": "b471bda7779b21df637fdcd9ea32fbb664ed03a525fc9f0a33afc43048fba8b3"
+    },
+    {
+      "path": "runtime/split/minimax_h3_portable_v1.zip.part001",
+      "bytes": 41943040,
+      "sha256": "ac9c41a0a052682ccb15e6853bdc004dc5ab8d755c04298cea6d8511d26580f5"
+    },
+    {
+      "path": "runtime/split/minimax_h3_portable_v1.zip.part002",
+      "bytes": 41943040,
+      "sha256": "3ef061f68aad7333c63a22d2783e7715bd23cad81e2f26f87110c00079d90460"
+    },
+    {
+      "path": "runtime/split/minimax_h3_portable_v1.zip.part003",
+      "bytes": 27007486,
+      "sha256": "36037aa657d3904851100cada2214f90649510d7837d382a4d649956b4beb614"
+    },
+    {
+      "path": "runtime/split/minimax_h3_resident_adaln_ab_v56_project.zip.part001",
+      "bytes": 36700160,
+      "sha256": "ebad23d02d70bed4150f8c32e8390bfd030fdbd914c4c4d1f3b8bac47a9ac020"
+    },
+    {
+      "path": "runtime/split/minimax_h3_resident_adaln_ab_v56_project.zip.part002",
+      "bytes": 33107306,
+      "sha256": "b6ca036ead0770770940bf651bbb3d957b35f577415a7f7f61f842434534f6d9"
+    },
+    {
+      "path": "runtime/split/README.txt",
+      "bytes": 307,
+      "sha256": "b2b3fa9a7c454440a20585634b6bfea7550ec0e2d922bd98f4b98ba0cd5f57f4"
     },
     {
       "path": "source/native_sources.zip",
@@ -598,7 +633,7 @@
       ".gitignore"
     ]
   },
-  "manifest_scope": "all tracked repository files except submission_manifest.json",
+  "manifest_scope": "all tracked repository files except submission_manifest.json and .git",
   "entrypoint": "run.py",
   "script_roles": {
     "reproduce.sh": "default precompiled reproduction; BUILD=1 enables local build",

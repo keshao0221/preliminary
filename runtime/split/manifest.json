@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "note": "Split parts are concatenated in part-number order by run.py; reassembled file must match the original SHA256.",
+  "files": [
+    {
+      "name": "minimax_h3_portable_v1.zip",
+      "bytes": 110893566,
+      "sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946",
+      "parts": [
+        {
+          "name": "minimax_h3_portable_v1.zip.part001",
+          "bytes": 41943040,
+          "sha256": "ac9c41a0a052682ccb15e6853bdc004dc5ab8d755c04298cea6d8511d26580f5"
+        },
+        {
+          "name": "minimax_h3_portable_v1.zip.part002",
+          "bytes": 41943040,
+          "sha256": "3ef061f68aad7333c63a22d2783e7715bd23cad81e2f26f87110c00079d90460"
+        },
+        {
+          "name": "minimax_h3_portable_v1.zip.part003",
+          "bytes": 27007486,
+          "sha256": "36037aa657d3904851100cada2214f90649510d7837d382a4d649956b4beb614"
+        }
+      ]
+    },
+    {
+      "name": "minimax_h3_resident_adaln_ab_v56_project.zip",
+      "bytes": 69807466,
+      "sha256": "07813acfa6be874953a124f89c8322df561c2188cf8e0b64537baae7519017e3",
+      "parts": [
+        {
+          "name": "minimax_h3_resident_adaln_ab_v56_project.zip.part001",
+          "bytes": 36700160,
+          "sha256": "ebad23d02d70bed4150f8c32e8390bfd030fdbd914c4c4d1f3b8bac47a9ac020"
+        },
+        {
+          "name": "minimax_h3_resident_adaln_ab_v56_project.zip.part002",
+          "bytes": 33107306,
+          "sha256": "b6ca036ead0770770940bf651bbb3d957b35f577415a7f7f61f842434534f6d9"
+        }
+      ]
+    }
+  ],
+  "entry": {
+    "name": "run.py",
+    "bytes": 73015,
+    "sha256": "dff1a71c5cfbcd99864c4c3aadbb9680dcce6ae8fd245db2079bcf061c1a4fbd"
+  },
+  "image": {
+    "name": "Golde33443.jpg",
+    "bytes": 212652,
+    "sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22"
+  }
+}
