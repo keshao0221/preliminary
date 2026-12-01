@@ -1,0 +1,1314 @@
+{
+  "schema_version": 1,
+  "package_id": "H3_PUBLIC_MHA_V1_CANDIDATE",
+  "configuration": {
+    "portable_bundle_name": "minimax_h3_portable_v1.zip",
+    "portable_bundle_sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946",
+    "model_source_sha256": "d7fb5db2b51dbb34538177d3ae9e34c6984e4907aaa9b5551c5c64baa2564886",
+    "cast_bundle_name": "minimax_ninetoothed_cast_gfx936_v1.zip",
+    "cast_bundle_sha256": "18544b574bb8d07b26ca2d1f495fee38f4e28c541bddd0c94a64596e64acff68",
+    "parent_cast_host_sha256": "14f483be03d1686b6d93875e2e9820510138468b606a516989b83a50662134bd",
+    "rotary_bundle_name": "minimax_ninetoothed_h3_rotary_gfx936_v1.zip",
+    "rotary_bundle_sha256": "f7f841fb7029e0df4b4017a1ed0f8463c8410af84b57a1bd052ac3b38fc85ad1",
+    "rotary_host_sha256": "d6654c240c79fb1fa6ec9253dd142d23946fea6dc5e69ac6883c3a34f8521f96",
+    "mrope_bundle_name": "minimax_ninetoothed_mrope_gfx936_v1.zip",
+    "mrope_bundle_sha256": "0574247d2ee6df3591065539a080ca3aae530b40228248bf17345753097116e9",
+    "parent_mrope_host_sha256": "b28ac31518fc651cc42ab1da6cdacbb60d7d38c388f5df9aa8e53b3f12058703",
+    "silu_bundle_name": "minimax_ninetoothed_silu_gfx936_v1.zip",
+    "silu_bundle_sha256": "771af6e2f611f2ff5b69600bb0691dfdac62fe787020544b26d09a4be8af4ba9",
+    "silu_host_sha256": "430363ea1fbb060c8900a3ee08da17aaeeab0ddcc2f3a94470a3d98204d105fc",
+    "swiglu_bundle_name": "minimax_ninetoothed_swiglu_gfx936_v1.zip",
+    "swiglu_bundle_sha256": "6379fb417d98a619625ae0d9e9a88bde24a37163f38778379d40472f3430b103",
+    "swiglu_host_sha256": "dd432daea9ee410a3ba96ccfd2cb292f7d781cf291ccfa385dbebc01949fa15a",
+    "rms_bundle_name": "minimax_ninetoothed_rms_norm_gfx936_v2.zip",
+    "rms_bundle_sha256": "2667c93e873374ed5a70258d1bdfa57a78b8340047864e58878d7f902fe9e799",
+    "rms_host_sha256": "4abf193c98446001aacc8ce55c9332fdc7404cdc87fd6502ea142c5d7cdfff34",
+    "core_sha256": "fa2aa254cd0c02c24d0c115338a8f8e343c856d42250ebb8f06118c773dca2b8",
+    "cast_host_sha256": "8001550cf17d9a9dade6f54ad7827d4909783868d6bebcd4fb377669c1c77c4c",
+    "mrope_host_sha256": "6c8a65da8d34e1a3d45adb54c8989f467202f0789e4de326a3a6feb64dccb311",
+    "baseline_launcher_sha256": "21e55dd946de54586f4b871f296b15b58729e646ddcb5057bd548f0206065e69",
+    "baseline_latents_sha256": "ff19288ec41b29ab38e373805a5b5cc45aa34eb9eb34e870b85465c52d87196d",
+    "rms_validation_overrides": {
+      "runtime.py": "b11ca04cb672e709d655b849a1ef9c9a9a84d98d8f8db15309f6c3b36a290516",
+      "test_cpu.py": "fc4b1afae30993632863c597dc78948075b7426e5c812dd2741a09f398d5cf18"
+    },
+    "phase_time_limits": {
+      "local_check": 90,
+      "preflight": 100,
+      "model_each": 330,
+      "inspection_each": 40,
+      "comparison": 30
+    },
+    "rms_reference_contract_version": 3,
+    "parent_rms_host_sha256": "61fcbac7f1c882ee318583f3993d2d1d0aa75d077eb8e00c71f3fb5c73ecc701",
+    "ordered_backend_manifest_sha256": "4ea6a24a5227627faa3d4f8a1edb1849ca6b488436d12de6a945b20d7fa2a5e3",
+    "ordered_kernel_overlay": [
+      {
+        "source": "device_build/tile128/generation_report.json",
+        "target": "tile128/generation_report.json",
+        "sha256": "966fd15963b07b8e37813425aa091f8d9995a96b75f8e6bec23a5bc3bcf2e98c",
+        "parent_v2_sha256": "4e49b50b85911b49fa10aca6402ef5840702c3ae981691a65dbdce8f15ba729f"
+      },
+      {
+        "source": "device_build/tile128/ninetoothed_generated.py",
+        "target": "tile128/ninetoothed_generated.py",
+        "sha256": "d8f6c5854270478b300eacdfd39db725f4822b3495404300677157103effd0ab",
+        "parent_v2_sha256": "e43f301e295d8566c9e902f5a6614e03572dc35f12dfb1659dbb5861d800d0aa"
+      },
+      {
+        "source": "device_build/tile128/rms_norm_definition_specialized.py",
+        "target": "tile128/rms_norm_definition_specialized.py",
+        "sha256": "4bc6bd35d7c5fab3ca9fff4bdc88a4168d3c5a4555eed56b14987dec77e20757",
+        "parent_v2_sha256": null
+      },
+      {
+        "source": "device_build/tile128/kernels/f32_f32/kernel.hsaco",
+        "target": "tile128/kernels/f32_f32/kernel.hsaco",
+        "sha256": "75a1b111c8994f967a43624b07d3d0556681e67e9e6951264ed4a69bf2007890",
+        "parent_v2_sha256": "b66067a6172a0ec1bd8b0faceeea919e576818c60ff842b078c4bcce34adc8cf"
+      },
+      {
+        "source": "device_build/tile128/kernels/f32_f32/compiler_metadata.json",
+        "target": "tile128/kernels/f32_f32/compiler_metadata.json",
+        "sha256": "c5d7b4c17e443bd446ada8cec362b44f3b8b8b5d43f4dc1ccda41b41a761c522",
+        "parent_v2_sha256": "f6b57067686150ea9db8523ddec94680a9fdccb23154472b743aa78b57d62544"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_f16/kernel.hsaco",
+        "target": "tile128/kernels/f16_f16/kernel.hsaco",
+        "sha256": "30557d3bf977f906ea2fb3dd937713e49e24a486e075e45bb2da778a6b0c25bd",
+        "parent_v2_sha256": "91e5c3d496b4669e7a9a358015e5c0209c5858512c3be764fc59f209ef0174bd"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_f16/compiler_metadata.json",
+        "target": "tile128/kernels/f16_f16/compiler_metadata.json",
+        "sha256": "baf6daff35b90aba11b0518408a7c89c51fd61212c1dc89ab5135b1a54543947",
+        "parent_v2_sha256": "97b51461f8ce66ad8be0227a8dc719699c6e0aa31bcb601ccbf678cb48137bc0"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_bf16/kernel.hsaco",
+        "target": "tile128/kernels/f16_bf16/kernel.hsaco",
+        "sha256": "64a5413bb5c44519f20fed85edcc02e9c2b158485bf79f74004622ef4992f62d",
+        "parent_v2_sha256": "d1205eebe9d4b51cb84983576e9dc00ef3dea4fbcdec6f002fcdf7f9e8b2e3db"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_bf16/compiler_metadata.json",
+        "target": "tile128/kernels/f16_bf16/compiler_metadata.json",
+        "sha256": "2aa9374e4283d0994ce552fde39516ab78b4b91b0065a5a95864d2c1f076f466",
+        "parent_v2_sha256": "54c56fddfde58d970bd165596362a781ef14c515347fe829deda3293ccc217dd"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_f32/kernel.hsaco",
+        "target": "tile128/kernels/f16_f32/kernel.hsaco",
+        "sha256": "32e2114d8f6ce905c7a13fed853e153386bd16618630568b7254b8684d0dc68f",
+        "parent_v2_sha256": "8cb9e7ba1e4631c36b5abca3c055f75d2987cfd6f92c84e37f40f6b5344a0249"
+      },
+      {
+        "source": "device_build/tile128/kernels/f16_f32/compiler_metadata.json",
+        "target": "tile128/kernels/f16_f32/compiler_metadata.json",
+        "sha256": "79ad7d193aefd3177e8ec1b253948063e7ddc07b4939ff8c480d1c97cc13e6b3",
+        "parent_v2_sha256": "69caabcd160f3734873127e5ad48773b8bba055f4686dd1cb3583bb971d8e278"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_bf16/kernel.hsaco",
+        "target": "tile128/kernels/bf16_bf16/kernel.hsaco",
+        "sha256": "bc750b701964831d19829133643b9178605a3381304ff0a9e282c28a983fd113",
+        "parent_v2_sha256": "9c81f681d32b5652f6fc440501f96baf32ce254d002549804e73b22624040c44"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_bf16/compiler_metadata.json",
+        "target": "tile128/kernels/bf16_bf16/compiler_metadata.json",
+        "sha256": "a13568951fff4ad13844eceee428df1e2fe0f1d776a1f1b89291eb3d5e497132",
+        "parent_v2_sha256": "a3182116d90191ce86f7987614de4d746cc80e4d453c2b9f7a700a0e2650cbc0"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_f16/kernel.hsaco",
+        "target": "tile128/kernels/bf16_f16/kernel.hsaco",
+        "sha256": "a18cff73fc370b91e6e61a38da53c677088d74c17650c8fa6118e3b3a721fdce",
+        "parent_v2_sha256": "23df30bdcd30dff4a0a2777a5544810aa29fd13607245290017f6de73a0154da"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_f16/compiler_metadata.json",
+        "target": "tile128/kernels/bf16_f16/compiler_metadata.json",
+        "sha256": "9eba8074786890ec2a8b134771eb9d15e8ecb9b56c1113e36a558f437e2e3f65",
+        "parent_v2_sha256": "145a7179385c54e2632b8347293200c706a7feaa132a438f4eed9e03aa5a4e0f"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_f32/kernel.hsaco",
+        "target": "tile128/kernels/bf16_f32/kernel.hsaco",
+        "sha256": "980953ae2eed46312c7ec350dcf17911fa9b8c2890d8583a9a7d47006836ddd7",
+        "parent_v2_sha256": "37755c8029383f916703a395610cf8922c4b387261dbcc1317fc58b94d8b84fa"
+      },
+      {
+        "source": "device_build/tile128/kernels/bf16_f32/compiler_metadata.json",
+        "target": "tile128/kernels/bf16_f32/compiler_metadata.json",
+        "sha256": "bc41bdbfed39f4e51d8bf023166b30f87ae69e74b9d15320b3225dac5e70f05b",
+        "parent_v2_sha256": "e6dfab3b21d77bcb72bab8253aa3367f9ebde3cb240720cc6668be6b399d7c93"
+      },
+      {
+        "source": "device_build/tile1024/generation_report.json",
+        "target": "tile1024/generation_report.json",
+        "sha256": "80ba41958b85fe01114205fb1ef79e65aee56754b87e067fb517c4eaa0297c73",
+        "parent_v2_sha256": "8a5a7b60c38aabd426cd8e4798b82e5d9eb4dd9e3c692180b94bff1b4364bcf6"
+      },
+      {
+        "source": "device_build/tile1024/ninetoothed_generated.py",
+        "target": "tile1024/ninetoothed_generated.py",
+        "sha256": "35cd4c03539e952b18c5c550bcd640a7f293c524b7d5fafbfecbc700773245fe",
+        "parent_v2_sha256": "76c748267c0897a606f75b5e2991ef398873b977b6afef7b8fb5dc62b2344a37"
+      },
+      {
+        "source": "device_build/tile1024/rms_norm_definition_specialized.py",
+        "target": "tile1024/rms_norm_definition_specialized.py",
+        "sha256": "d2584cd6199416da507c9caccdbde4c891e4775518ce06bdf6701f15571c01dc",
+        "parent_v2_sha256": null
+      },
+      {
+        "source": "device_build/tile1024/kernels/f32_f32/kernel.hsaco",
+        "target": "tile1024/kernels/f32_f32/kernel.hsaco",
+        "sha256": "81c19f74155ac4f42d1ff166db78b3d83d32e8442744e2922f5b08a416786b4e",
+        "parent_v2_sha256": "a4a3eb2affc1521f608eb5e65da1d80e7ec29b43ddfba1e88c4a5e647f28247c"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f32_f32/compiler_metadata.json",
+        "target": "tile1024/kernels/f32_f32/compiler_metadata.json",
+        "sha256": "4fd0e1b9b73a3000e8558aac4d7ffdc3a456473af502894a215a4e7633783948",
+        "parent_v2_sha256": "845505e580ccbbea7c98d382b2f706b85137cd34768d2f780ccf0d72fe574ceb"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_f16/kernel.hsaco",
+        "target": "tile1024/kernels/f16_f16/kernel.hsaco",
+        "sha256": "25dee96ebaa78310efae1a751e918ed4db8b8ecf33a754837e4baf9c3896bf7e",
+        "parent_v2_sha256": "b3351bc2266137e6159053eeeba1ad592af7647ec2691cb779b9ab23a4b3098d"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_f16/compiler_metadata.json",
+        "target": "tile1024/kernels/f16_f16/compiler_metadata.json",
+        "sha256": "7dfa023cb1aecd3b65c418ec7168bedc23a1fee359292c772acd87357a66f5f2",
+        "parent_v2_sha256": "4a4fff6f2867c42fe199e439db7db4ac7610691dd4aad76fef165e1c89b92946"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_bf16/kernel.hsaco",
+        "target": "tile1024/kernels/f16_bf16/kernel.hsaco",
+        "sha256": "6606704569137e39535e15e33bccd47cc8ff892181a73af77b6560e440631fbd",
+        "parent_v2_sha256": "c1b22669194fd59f088498eaab8f4d707ceedbea37ba631e1ad9f8c69c7cd6d4"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_bf16/compiler_metadata.json",
+        "target": "tile1024/kernels/f16_bf16/compiler_metadata.json",
+        "sha256": "c20199c7cbacb77c0bb899048e38063eff1e4f164565209819fb78cc7f4cafea",
+        "parent_v2_sha256": "1a15c5cf7f491ab566b6f80a29fd1e2d325e14210d61965607e84d24af406250"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_f32/kernel.hsaco",
+        "target": "tile1024/kernels/f16_f32/kernel.hsaco",
+        "sha256": "1e07170b372574c6632a7c693424b0982904b38ab57d29f978feb348e394f14f",
+        "parent_v2_sha256": "ba5214116f06f5e651e4b458a300a41183f8e41c7ab9c39d3983f97be30b9f21"
+      },
+      {
+        "source": "device_build/tile1024/kernels/f16_f32/compiler_metadata.json",
+        "target": "tile1024/kernels/f16_f32/compiler_metadata.json",
+        "sha256": "d7ef9cd629c426a30d60c9831d30ed3ef56b7e434ed84822099cbe9d3c5c4697",
+        "parent_v2_sha256": "ad8d9b2981e8b10633e0e6bc10e0ff21cc1ff9c6c771328740027e6844c8b4c0"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_bf16/kernel.hsaco",
+        "target": "tile1024/kernels/bf16_bf16/kernel.hsaco",
+        "sha256": "d0f49efa4e4920dd4671372a65d8e2de3b9ccfa756b42e8f9451c58600539a68",
+        "parent_v2_sha256": "08a61e180b855577a1f2164d8f5d06be72d61e0a802ada7cfb9ef6efb9604c65"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_bf16/compiler_metadata.json",
+        "target": "tile1024/kernels/bf16_bf16/compiler_metadata.json",
+        "sha256": "a521071f291b0088ddcf7f7afd3cab4cb0d304913ded124314ec5b6a2492a8d1",
+        "parent_v2_sha256": "7fc2e466486509a85042d0f9891ef00224d79086f8bf417965ff696d629aa37e"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_f16/kernel.hsaco",
+        "target": "tile1024/kernels/bf16_f16/kernel.hsaco",
+        "sha256": "e84ded86e0695cac37470b7c2dddbeedb058c315f7140cc7554f31c270f354fe",
+        "parent_v2_sha256": "9522d72660d3d5e57d78e7e0426a3c2ce2cf82faa29b86fa2aad9d53751a1668"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_f16/compiler_metadata.json",
+        "target": "tile1024/kernels/bf16_f16/compiler_metadata.json",
+        "sha256": "f774ee26bb0a0864310f6fc3cd67005a2248e34438771d853dd9e114d87ef8c6",
+        "parent_v2_sha256": "7ce58b4aebb994bc4a4216b1907dd89e70c07ed215fa8b7c324f032b608b0ac1"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_f32/kernel.hsaco",
+        "target": "tile1024/kernels/bf16_f32/kernel.hsaco",
+        "sha256": "dc8acf44d27074093482698d397e3fee927338268f86d35570414a6a8e92ed5b",
+        "parent_v2_sha256": "ce703d4ff592eaa69429db0f3de54101c054025824c7b229b082df8910eea806"
+      },
+      {
+        "source": "device_build/tile1024/kernels/bf16_f32/compiler_metadata.json",
+        "target": "tile1024/kernels/bf16_f32/compiler_metadata.json",
+        "sha256": "1535a2cc016f4d6308cd7d69f9c96dd897439f7331bb8aa0b2d8455ba8a1d2a8",
+        "parent_v2_sha256": "c0d34a2a7b2e6e9bffc07778325fdd92e088cf97fc7ef2f0876de178daffcfc0"
+      },
+      {
+        "source": "device_build/tile8192/generation_report.json",
+        "target": "tile8192/generation_report.json",
+        "sha256": "6cbba07dd9340c2b0588c22218d2c4c8e8c02fa14f12296b21594dbb7a8d540f",
+        "parent_v2_sha256": "c58ab9bc24186a939bed9074b313a9dc8f69953bda0accde329528e6a83870a0"
+      },
+      {
+        "source": "device_build/tile8192/ninetoothed_generated.py",
+        "target": "tile8192/ninetoothed_generated.py",
+        "sha256": "cf1a878c7f4d00270f3682e1c7438e2cab7b8b037757513132456c802488c3d2",
+        "parent_v2_sha256": "59bef05edecf149eaf0e7d253356b9a246d3b353b9890378aebd22773932c65f"
+      },
+      {
+        "source": "device_build/tile8192/rms_norm_definition_specialized.py",
+        "target": "tile8192/rms_norm_definition_specialized.py",
+        "sha256": "09be12848c7c69f365bac06dd1f8e0a9b4a01b04deb7cff75a19d17bd12f6fc6",
+        "parent_v2_sha256": null
+      },
+      {
+        "source": "device_build/tile8192/kernels/f32_f32/kernel.hsaco",
+        "target": "tile8192/kernels/f32_f32/kernel.hsaco",
+        "sha256": "b59afc764e8651925d4f567b9982ff9c276f164e16a1d86541b2b09f12a5eea6",
+        "parent_v2_sha256": "e6ad2a4cfc56d4b472081190274187e7d7117d0317e5670c5ae7392725833cde"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f32_f32/compiler_metadata.json",
+        "target": "tile8192/kernels/f32_f32/compiler_metadata.json",
+        "sha256": "b989e02b90e8e55346d08b1579d4cb1988e553d10a14d5ba32bfec822e548ff2",
+        "parent_v2_sha256": "1f9c6375fb0392dd8b87b1972ab13c4a8bf8aa4451e2942711f25478848924c4"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_f16/kernel.hsaco",
+        "target": "tile8192/kernels/f16_f16/kernel.hsaco",
+        "sha256": "c214cee4a20969d930062c85d57aecd8b5851846cbcb4dc13a0960654be6df1b",
+        "parent_v2_sha256": "2e84e388037ab38bf6b9954c101a0a750b6f91529e2bbe3448783afe69bcc203"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_f16/compiler_metadata.json",
+        "target": "tile8192/kernels/f16_f16/compiler_metadata.json",
+        "sha256": "f1423f16862f33a22806230c2ac9337d6177d458f3c73323dd0a5e8bb2bea214",
+        "parent_v2_sha256": "570e64a051f40510bffd65fef1c4c7718106f007275929f688df62c1cbfb5c10"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_bf16/kernel.hsaco",
+        "target": "tile8192/kernels/f16_bf16/kernel.hsaco",
+        "sha256": "3fb89ac1116eff83db198e066d667af7d5c6461ecd86b850dd6d965a791ec1cc",
+        "parent_v2_sha256": "8071433acbd053f8cf05505142a3193591ebe1d78d22adb4960e21fbc2b0d29a"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_bf16/compiler_metadata.json",
+        "target": "tile8192/kernels/f16_bf16/compiler_metadata.json",
+        "sha256": "9bcfceaa79f6c474c7bc0efcc4ac84cf5b5b91875e19fb098cd7c324361092aa",
+        "parent_v2_sha256": "91c72ba392fb28435b74ad5e73ae6869e615fe44b4c18e85ff561e6cf0dd8cb4"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_f32/kernel.hsaco",
+        "target": "tile8192/kernels/f16_f32/kernel.hsaco",
+        "sha256": "4f693eb62546c1ca8d5650cf9ec1bd8a9cb8af50a457da0f6916e29ad3c4c723",
+        "parent_v2_sha256": "89a3cf86486ea2e49bdee2bc9c7e3e7c03355cbb6b19dd51ca02a760fa82faaf"
+      },
+      {
+        "source": "device_build/tile8192/kernels/f16_f32/compiler_metadata.json",
+        "target": "tile8192/kernels/f16_f32/compiler_metadata.json",
+        "sha256": "48075f09f151a00e58a87db7162786554b1985ae1ef8e356e076dc78e5accaa4",
+        "parent_v2_sha256": "63a473c5438696070f1353fbadb80339f446e1cabcdf4632253ea97b1c73c9fc"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_bf16/kernel.hsaco",
+        "target": "tile8192/kernels/bf16_bf16/kernel.hsaco",
+        "sha256": "564c3df948b6b3482c9f799dfe65e635f3c4bbaf6dfb3f4731111232f7551077",
+        "parent_v2_sha256": "9536a685648d6565fa3e8bd7efdd0568e4c93fe1004a491e1bd6679b339274c0"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_bf16/compiler_metadata.json",
+        "target": "tile8192/kernels/bf16_bf16/compiler_metadata.json",
+        "sha256": "7139d77802c990c9ed551974d20cf839225828fcaf20a16c66bb4f9f2a85eca3",
+        "parent_v2_sha256": "c22082e154abed7877880b2d6f36aee7215e97f47d12355b6b0c2421e785f756"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_f16/kernel.hsaco",
+        "target": "tile8192/kernels/bf16_f16/kernel.hsaco",
+        "sha256": "b58a46d909e5febe0d4cde63be8441ba495dea18c40ee56e51ef8ed5a3def0e0",
+        "parent_v2_sha256": "3d4577a46f36d877200c7aa7fe49eaf15bc5ef587fe18c5bdf6325f31b9c1ed2"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_f16/compiler_metadata.json",
+        "target": "tile8192/kernels/bf16_f16/compiler_metadata.json",
+        "sha256": "8466b7e9275a47a0551dd17c94afda84e4ddda6fb16682abc8877d7560eeb4de",
+        "parent_v2_sha256": "db1e9464e785833dddd1196c6aab94ef93834eb8ea2656df02af696dc07055d1"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_f32/kernel.hsaco",
+        "target": "tile8192/kernels/bf16_f32/kernel.hsaco",
+        "sha256": "e7b7842686a613814c42fbdbe8a2d638c7cf41ec676cc779feebb1c7eb02224f",
+        "parent_v2_sha256": "9a352556839cdab1c64e00976a5185634f979bdf4e9710378d66f0c479160702"
+      },
+      {
+        "source": "device_build/tile8192/kernels/bf16_f32/compiler_metadata.json",
+        "target": "tile8192/kernels/bf16_f32/compiler_metadata.json",
+        "sha256": "bdf41e7bd627b809dc7a28ec40a22849a16532a21e83e84c2cb59ff65b2a1295",
+        "parent_v2_sha256": "9ab953176da214a916fb257405dcb8ca33d09bd330abcf52e69c7e2f1223548b"
+      },
+      {
+        "source": "rms_norm_definition.py",
+        "target": "rms_norm_definition.py",
+        "sha256": "2eea479911afb901409e65eabe1c0777454d58b1ea6b2f262175b41378805c8c",
+        "parent_v2_sha256": "36abc15b51b8af36cfe13f4f9c9ebe9990fe28875a8d056d3313866461de712c"
+      }
+    ],
+    "encoder_rms_expected_per_device": {
+      "0": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "1": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "2": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "3": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "4": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "5": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "6": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      },
+      "7": {
+        "launches": 101,
+        "pairs": {
+          "f32_f32": 0,
+          "f16_f16": 0,
+          "f16_bf16": 0,
+          "f16_f32": 0,
+          "bf16_bf16": 101,
+          "bf16_f16": 0,
+          "bf16_f32": 0
+        },
+        "tiles": {
+          "128": 100,
+          "1024": 0,
+          "8192": 1
+        }
+      }
+    },
+    "prior_ordered_gpu_result_sha256": "2cb7913ca45bcf5fb8a8a437b9982bb8835145554c72c48d32f03e029a613a2a",
+    "prior_ordered_probe_bundle_sha256": "e18f60a9057175078a388673f16ec3d7cb7b68089b4021f41c01e2891cae3df5",
+    "rms_launch_geometry": {
+      "threads": 64,
+      "shared_bytes": 0
+    },
+    "prompt_and_generation_specification": "User has not specified; existing frozen debug regression fixture retained",
+    "parent_ordered_bundle_name": "minimax_h3_order_integration_v1.zip",
+    "parent_ordered_bundle_sha256": "11deff8ad018c350b511ec0821457a59e94dd5a982ff0384fb36cb35722a133d",
+    "prior_model_result_sha256": "7d275e99e8a913c4fdc22e4e9fb438b520dbb2a5f31ab8c75a1da66ed7b4ee82",
+    "prior_component_report_sha256": "16f8959f6bf967e4614886c4191283e12f5105f2f12aabe35d1ebda4abc9db68",
+    "schedule_points": 10,
+    "expected_h3_calls": 9,
+    "scheduler_source_sha256": "b6fe1b29d5bc7f134213c175817803f569db77de433480e13f4c71c50e4b7758",
+    "common_model_arguments": [
+      "fl2va",
+      "--runtime-device",
+      "hygon",
+      "--gpus",
+      "0,1,2,3,4,5,6,7",
+      "--model-path",
+      "/public/home/aclsylqidf/shared/MiniMax-H3",
+      "--text",
+      "A small boat on a calm lake at sunrise",
+      "--steps",
+      "10",
+      "--num-frames",
+      "124",
+      "--height",
+      "256",
+      "--width",
+      "256",
+      "--seed",
+      "42"
+    ],
+    "reference_mode": "Same frozen native InfiniLM/core/weights; all six NineToothed environment roots disabled",
+    "candidate_mode": "All six verified NineToothed backends enabled",
+    "full_component_evidence_scope": "Reused from passed parent job; fresh current-job eight-device preflight only",
+    "public_case": {
+      "case_id": "POD_PUBLIC_DOG_FL2VA_TEN_POINTS",
+      "prompt": "A dog falls asleep",
+      "width": 576,
+      "height": 384,
+      "frames": 124,
+      "fps": 24,
+      "steps": 10,
+      "seed": 42,
+      "expected_h3_calls": 9,
+      "image_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+      "image_bytes": 212652,
+      "image_size": [
+        800,
+        965
+      ],
+      "latent_video_shape": [
+        1,
+        24,
+        37,
+        24,
+        36
+      ],
+      "latent_audio_shape": [
+        2,
+        32,
+        207
+      ],
+      "condition_shape": [
+        1,
+        24,
+        1,
+        24,
+        36
+      ],
+      "condition_video_rows": 216,
+      "video_rows": 8208,
+      "audio_rows": 414,
+      "source": "https://gxtctab8no8.feishu.cn/docx/G6BNd1A3OoyAHdxmpJacQbuInuD",
+      "input_original_organizer_checksum_verified": false,
+      "official_similarity_threshold": null
+    },
+    "public_phase_time_limits": {
+      "cpu": 160,
+      "blas": 120,
+      "preflight": 90,
+      "model": 460,
+      "inspection": 60
+    },
+    "reference_kind": "PyTorch legacy, text GPUs 0-3 and H3 GPUs 4-7, math attention",
+    "candidate_kind": "Native InfiniLM TP8 seven Nine backends including real MHA; video VAE SiLU retained",
+    "public_workflow_scope": "Replace specific handwritten HYGON MHA with Nine; verify actual per-call dispatch and full public FL2VA",
+    "frozen_model_entry_sha256": "5fb0ab079cbb93ab46773434b10a1b058c67d47404198add4e3d0d4041393364",
+    "torch_h3_source_sha256": "45f1d4a4e9e72128f0d6c5b5d66379b61131a354b58d2776280a83f6c89f8d51",
+    "vae_bridge_preflight_seconds": 90,
+    "total_planned_phase_seconds": 1040,
+    "vae_silu_expected_counts": {
+      "video_vae_encode": 150,
+      "video_vae_decode": 1512
+    },
+    "parent_public_bundle_sha256": "f17ff167c0b9a692cabd1809946787a1e30794aab4b94c4b58ed1b1016d4da54",
+    "parent_vae_v2_bundle_sha256": "dbdf46b4e8b614026e863acce62571529f377d34b36624d7b55dae3faa00122a",
+    "parent_vae_v3_bundle_sha256": "f56ca2947b3239a576a001c53537857bb3758d04a35a3df0a5182c0b30741fe5",
+    "parent_core_sha256": "8c3ed0f323e4aeef19547216a4513015a1a72098e1bbcbf8515f6c74900fc762",
+    "mha_bundle_name": "minimax_ninetoothed_mha_gfx936_v1.zip",
+    "mha_bundle_sha256": "431f865a0b0331f953c66f57531f5a52edb602236cc6b44d765f9de63101685b",
+    "mha_runtime_sha256": "5bcb8cf58cd3406eb4cd7f8b4a9c57b68566b530f854adcc77aecb31a1cb99fe",
+    "mha_companion_libraries": {
+      "libinfiniop.so": "e7f4a94e9b6fbb84571488104f381404be877d5aab53417a75964d750800f75f",
+      "libinfinirt.so": "8e451a3eec349ae01477dddbd66e5b214b816fc2c77d26767dc96e472a6d5929",
+      "libinfiniccl.so": "81183241721bbacca06afa8a269ec3c2bbe80a09f74527a6690d53d4a35d2bf3"
+    },
+    "mha_component_acceptance_sha256": "f4bb0ddc2958662b29f4b5b96749e40e1dd44dd4ef95e18e4ece19983a98ab56",
+    "mha_component_acceptance": {
+      "source_sha256": "f2379ec496f068bec783c070b1c258bb07b29ee285e40d339b222a1643d3de43",
+      "bundle_sha256": "431f865a0b0331f953c66f57531f5a52edb602236cc6b44d765f9de63101685b",
+      "core_sha256": "fa2aa254cd0c02c24d0c115338a8f8e343c856d42250ebb8f06118c773dca2b8",
+      "actual_model_executed": false,
+      "training_executed": false,
+      "preliminary_admission_passed": false,
+      "full_h3_integration_verified": false,
+      "status": "NINE_MHA_COMPONENT_GPU_VERIFIED_FULL_MODEL_INTEGRATION_PENDING",
+      "numerical_cases": 144,
+      "replay_executions": 6,
+      "rejection_cases": 12,
+      "public_geometry_cases": 1,
+      "actual_device_launches": 127,
+      "eight_device_dtype_matrix_verified": true,
+      "synthetic_public_geometry_is_not_model_execution": true
+    },
+    "mha_kernel_manifest": {
+      "kernels": [
+        {
+          "dtype": "f32",
+          "head_tile": 64,
+          "binary": "tile64/kernels/f32/kernel.hsaco",
+          "sha256": "d3837d6fbc6b757c7650aaac0eb6dae7b96ba4ff6c11a081de2439693cb70f15",
+          "shared_bytes": 16384,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*fp32",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*fp32",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*fp32",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*fp32",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        },
+        {
+          "dtype": "f16",
+          "head_tile": 64,
+          "binary": "tile64/kernels/f16/kernel.hsaco",
+          "sha256": "2c20ef9a183a3a5e33c1ee20023f52ca6ec657fcef521a52fdb7a6f9d6deb46a",
+          "shared_bytes": 8192,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*fp16",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*fp16",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*fp16",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*fp16",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        },
+        {
+          "dtype": "bf16",
+          "head_tile": 64,
+          "binary": "tile64/kernels/bf16/kernel.hsaco",
+          "sha256": "dd166675922a8ca43e0e3efdad62a7a68dc478eae36b7748bf15cbea8f00b97d",
+          "shared_bytes": 8192,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*bf16",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*bf16",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*bf16",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*bf16",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        },
+        {
+          "dtype": "f32",
+          "head_tile": 128,
+          "binary": "tile128/kernels/f32/kernel.hsaco",
+          "sha256": "a4ae6aaff4dcbbba1b0f9aa7c5f79536b73bdcc2fe2e07a60e5fa265acde630c",
+          "shared_bytes": 32768,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*fp32",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*fp32",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*fp32",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*fp32",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        },
+        {
+          "dtype": "f16",
+          "head_tile": 128,
+          "binary": "tile128/kernels/f16/kernel.hsaco",
+          "sha256": "88e4f90522131aecf711e7d8abb3d46a8d94bff5819b7147d41ebd4195fda378",
+          "shared_bytes": 16384,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*fp16",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*fp16",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*fp16",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*fp16",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        },
+        {
+          "dtype": "bf16",
+          "head_tile": 128,
+          "binary": "tile128/kernels/bf16/kernel.hsaco",
+          "sha256": "ccd65d753c125250f1ba2f5bb0f6a4e05220db23b9c94b3c20d3c70640114213",
+          "shared_bytes": 16384,
+          "threads": 256,
+          "signature": {
+            "e_scale": "fp32",
+            "f_key_length": "i64",
+            "g_query_length": "i64",
+            "h_groups": "i64",
+            "i_causal": "i64",
+            "ninetoothed_a_output_pointer": "*bf16",
+            "ninetoothed_a_output_size_0": "i64",
+            "ninetoothed_a_output_size_1": "i64",
+            "ninetoothed_a_output_size_2": "i64",
+            "ninetoothed_a_output_size_3": "i64",
+            "ninetoothed_a_output_stride_0": "i64",
+            "ninetoothed_a_output_stride_1": "i64",
+            "ninetoothed_a_output_stride_2": "i64",
+            "ninetoothed_a_output_stride_3": "i64",
+            "ninetoothed_b_query_pointer": "*bf16",
+            "ninetoothed_b_query_size_0": "i64",
+            "ninetoothed_b_query_size_1": "i64",
+            "ninetoothed_b_query_size_2": "i64",
+            "ninetoothed_b_query_size_3": "i64",
+            "ninetoothed_b_query_stride_0": "i64",
+            "ninetoothed_b_query_stride_1": "i64",
+            "ninetoothed_b_query_stride_2": "i64",
+            "ninetoothed_b_query_stride_3": "i64",
+            "ninetoothed_c_key_pointer": "*bf16",
+            "ninetoothed_c_key_size_0": "i64",
+            "ninetoothed_c_key_size_1": "i64",
+            "ninetoothed_c_key_size_2": "i64",
+            "ninetoothed_c_key_size_3": "i64",
+            "ninetoothed_c_key_stride_0": "i64",
+            "ninetoothed_c_key_stride_1": "i64",
+            "ninetoothed_c_key_stride_2": "i64",
+            "ninetoothed_c_key_stride_3": "i64",
+            "ninetoothed_d_value_pointer": "*bf16",
+            "ninetoothed_d_value_size_0": "i64",
+            "ninetoothed_d_value_size_1": "i64",
+            "ninetoothed_d_value_size_2": "i64",
+            "ninetoothed_d_value_size_3": "i64",
+            "ninetoothed_d_value_stride_0": "i64",
+            "ninetoothed_d_value_stride_1": "i64",
+            "ninetoothed_d_value_stride_2": "i64",
+            "ninetoothed_d_value_stride_3": "i64"
+          },
+          "trailing_null_scratch_arguments": 2
+        }
+      ]
+    },
+    "mha_preflight_seconds": 60,
+    "mha_expected_call_formula": "num_layers + token_refiner_num_layers (same frozen fallback/default resolution as SwiGLU)"
+  },
+  "files": [
+    {
+      "path": "Golde33443.jpg",
+      "bytes": 212652,
+      "sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2845,
+      "sha256": "5f08659248d14a97ef989c812a66ffa44979e2901ea58fa1c266bfe6c4428a71"
+    },
+    {
+      "path": "README_VAE.md",
+      "bytes": 3687,
+      "sha256": "746418427eef5e1284416f76d1bd00b848c5d682e105d9cb912884366b6fc766"
+    },
+    {
+      "path": "baseline/denoised_latents.safetensors",
+      "bytes": 962552,
+      "sha256": "ff19288ec41b29ab38e373805a5b5cc45aa34eb9eb34e870b85465c52d87196d"
+    },
+    {
+      "path": "bootstrap_template.py",
+      "bytes": 5727,
+      "sha256": "8d09bfbfe48ff9777c426c962c0133f21572c1f51f34fe9bff2e1fcfa06f20ba"
+    },
+    {
+      "path": "bounded_process.py",
+      "bytes": 3522,
+      "sha256": "3e6451419fd3e5edf5adfcec1c690794396977b583ab98ce4dcae0d9def02f9f"
+    },
+    {
+      "path": "case_contract.py",
+      "bytes": 2696,
+      "sha256": "05d0a5940b681c7372ea30983c35f70ff1d1ab6c3d0e46f7e22616587bb70e2c"
+    },
+    {
+      "path": "cast_observer_base.py",
+      "bytes": 5099,
+      "sha256": "f48264658f88f7e9cd51e1d864c04233d722467fead7b3421512ed180aa8fea8"
+    },
+    {
+      "path": "compare_pair.py",
+      "bytes": 4227,
+      "sha256": "0637ba0f4d07cda2b73ab06db479ce99e5bcc0b073d8ec4a1ce12472c26a9c6f"
+    },
+    {
+      "path": "compare_runs.py",
+      "bytes": 2171,
+      "sha256": "18d63fa5f699e2288121cc7abafad5f5d8d47b8949153721e1e5fedb5b10b215"
+    },
+    {
+      "path": "components.py",
+      "bytes": 972,
+      "sha256": "a6936934b9bb8280b18daccd827fb7fd703d652248e0c29d852dd667538f6d13"
+    },
+    {
+      "path": "cpu_binding.py",
+      "bytes": 2106,
+      "sha256": "b1161004bf048e0a82c731fd493b564ae5ed1053940eb43fd26dea2ba9980a0d"
+    },
+    {
+      "path": "cpu_check.py",
+      "bytes": 8115,
+      "sha256": "a57909f25991444ebd13e269306edcee42e756ed4969ed5d23841786ea33e992"
+    },
+    {
+      "path": "five_counters.py",
+      "bytes": 2524,
+      "sha256": "02e0619fccf41a931098f2bb227b2d35666e21a2a9a28e0cb29fa51d19b8ee27"
+    },
+    {
+      "path": "frozen_helpers.json",
+      "bytes": 5487,
+      "sha256": "2029907afca6d6be088b98e4191bf612d3f97345ad06392ec0d5be2d4a9f6f78"
+    },
+    {
+      "path": "inspect_outputs.py",
+      "bytes": 4892,
+      "sha256": "bc700f66a2190084ac4c285f71d10c833fb544abbddb61e57f9ad64c16e2619c"
+    },
+    {
+      "path": "inspect_run.py",
+      "bytes": 2806,
+      "sha256": "ee46a55b651d94145cfe865ee319641ef5ef41b4d2e20ab1641981fc9a5542fd"
+    },
+    {
+      "path": "inventory.py",
+      "bytes": 1099,
+      "sha256": "109212f35bf66146fa9d974ff2f376be428fc1e690cf7d7ea16355118c5b6063"
+    },
+    {
+      "path": "latent_review_base.py",
+      "bytes": 16383,
+      "sha256": "dd490eea8a746d6728b23d95cc5889ce98c4971b5aead0c79e386627f2399bb6"
+    },
+    {
+      "path": "local_check.py",
+      "bytes": 12440,
+      "sha256": "6de82e3f31835a5bfd24f35b8c44d04bc2f3303f0c6aceae4d6431ab1eaab44f"
+    },
+    {
+      "path": "mha_component_acceptance.json",
+      "bytes": 749,
+      "sha256": "f4bb0ddc2958662b29f4b5b96749e40e1dd44dd4ef95e18e4ece19983a98ab56"
+    },
+    {
+      "path": "mha_component_reviewer.py",
+      "bytes": 11377,
+      "sha256": "55bcd51b68e16a71d3e0e764e44978934d1c6bd05aacaee2d1ce7f1856618161"
+    },
+    {
+      "path": "mha_contract.py",
+      "bytes": 4193,
+      "sha256": "36a255950d869168b7dfbaff5ed47c3544b5e2d4fdf151a57633b6f434e9d77d"
+    },
+    {
+      "path": "mha_model_observer.py",
+      "bytes": 3558,
+      "sha256": "9c1079e94dd450f848a92697f0685f1049d7bcdf121ce25e63fa33d377d78ccd"
+    },
+    {
+      "path": "mha_preflight.py",
+      "bytes": 1679,
+      "sha256": "f5ab2afd539a7fbfe28567434c04242a4be51a38e94bb532bc52ffe27baeaa3d"
+    },
+    {
+      "path": "mha_unpack.py",
+      "bytes": 6096,
+      "sha256": "81f1f8527724f799b5a84cd8fe2a5a2d26fe4bbe1f2b771100aed6810b858265"
+    },
+    {
+      "path": "model_counts.py",
+      "bytes": 1201,
+      "sha256": "e0085b6abee613d11eb3d685acd3d989ebb9f1681c711ee252e0feb899a00b28"
+    },
+    {
+      "path": "model_wrapper.py",
+      "bytes": 2716,
+      "sha256": "7ba903f012384190d8cad3e3f36a198c443c930f26a226a06b90090f00bf0d32"
+    },
+    {
+      "path": "modes.py",
+      "bytes": 1304,
+      "sha256": "537e4549365a0e7ff49913b30456b6e92bb159350ccdc4a27aef170e0ab7643a"
+    },
+    {
+      "path": "observer.py",
+      "bytes": 4625,
+      "sha256": "9d0f39366fd5dd9cc8de49595f633e9308c5d3194b5855ea9ee706c4c073b051"
+    },
+    {
+      "path": "official_compare_provenance.json",
+      "bytes": 314,
+      "sha256": "96fab6f8d2e6bc436f4bbd6f9fcbdadd8196250b07927b84f32390687a09225a"
+    },
+    {
+      "path": "official_compare_reference.py",
+      "bytes": 28708,
+      "sha256": "e143c28e4b3acb885662e0aa238aa00ca17cbcc82077f465f2ce57d0f1225590"
+    },
+    {
+      "path": "ordered_validation.py",
+      "bytes": 1370,
+      "sha256": "b65ee64dbb517f0cd91af50c53aed048c83807d1faa0290cadce09684db2f7b4"
+    },
+    {
+      "path": "package_mha.py",
+      "bytes": 5877,
+      "sha256": "4e1f6bad77c5097ebdee646587d63dfc80b67502b505d738313c9980a34994bf"
+    },
+    {
+      "path": "package_vae.py",
+      "bytes": 4977,
+      "sha256": "dcd8e72accadafc62334beecdfcc89d5a3be02683e6348d9349c223c8dab06dd"
+    },
+    {
+      "path": "pair_observer_base.py",
+      "bytes": 5566,
+      "sha256": "2614ae5039bfa48a5ec3cbb6c4eaed5d9c4158ae933db0ce85a062a46727509a"
+    },
+    {
+      "path": "parent_unpack.py",
+      "bytes": 7063,
+      "sha256": "2182f3d65f893bd0593fa5540711710f6b1f649abd0e72fb9b808183ad740ac4"
+    },
+    {
+      "path": "preflight.py",
+      "bytes": 9926,
+      "sha256": "e684572437ac6d0d8b1e46623a6564135bc237aa5039069c9adee7629ee6a1a2"
+    },
+    {
+      "path": "prior_component_report.json",
+      "bytes": 260998,
+      "sha256": "16f8959f6bf967e4614886c4191283e12f5105f2f12aabe35d1ebda4abc9db68"
+    },
+    {
+      "path": "progress.py",
+      "bytes": 680,
+      "sha256": "cb716ec57ecae719726cc5e2462021e187079d86ff66f97bf94b0de3c8e87fdc"
+    },
+    {
+      "path": "quad_counters.py",
+      "bytes": 2477,
+      "sha256": "c636eb4ea3202151464fd67457893fada7d2f13df5a03070f251a83ac3d64b9c"
+    },
+    {
+      "path": "review_remote.py",
+      "bytes": 18977,
+      "sha256": "e2a5af9b2b53472e33059ec302e8212bec90be11a73c9e1a84bf4072b50e15ad"
+    },
+    {
+      "path": "rms_component_contract.py",
+      "bytes": 6192,
+      "sha256": "90b611d840de8e883094c5e5b9a7e280baa4dbb949c7b14a4fc8675920b7cfe2"
+    },
+    {
+      "path": "rocblas_probe.py",
+      "bytes": 4393,
+      "sha256": "4c694e83d71b5cfb1971974d37272c270b8371c1b303159db75e04b4292e9381"
+    },
+    {
+      "path": "rocblas_runtime.py",
+      "bytes": 3297,
+      "sha256": "9a154a29b778ab7a51b1520654678218cf3293ee7ff080b521e0ffc2c0857e5c"
+    },
+    {
+      "path": "sample_observer.py",
+      "bytes": 11959,
+      "sha256": "54d7b3e08caa2be051e480c17203072a32d5cc486dbe08f96286704a30203950"
+    },
+    {
+      "path": "six_counters.py",
+      "bytes": 2712,
+      "sha256": "a967d9bcdf34a28187ded7735c9239058b9c3ad41e1fe637c549525d6c76a6e2"
+    },
+    {
+      "path": "source_provenance.json",
+      "bytes": 822,
+      "sha256": "1644d7c34cd9eeee94d286a862889f408406166d1bdfd0c2b4ea7e2422ae7c1f"
+    },
+    {
+      "path": "staging.py",
+      "bytes": 7465,
+      "sha256": "4666e151e119ce459a6e2cb7e7daf66fbddfda6029ff884a1e8c28bbdc2c32ed"
+    },
+    {
+      "path": "supervisor.py",
+      "bytes": 7924,
+      "sha256": "17b0cd2b202e522dc800ae47147837eab4a58eab422cf40bf20c383668738301"
+    },
+    {
+      "path": "test_cpu_binding.py",
+      "bytes": 2444,
+      "sha256": "4824e8d6d85a81268750477bd1a10f22ed2ea31d8817ba86343ed7cee05b8e89"
+    },
+    {
+      "path": "test_latent_comparison.py",
+      "bytes": 3286,
+      "sha256": "b5b922db74251e4e2ee05538fe90c5e8722ea6be1f46bbbde744f9d38c56c783"
+    },
+    {
+      "path": "test_mha_contract.py",
+      "bytes": 2367,
+      "sha256": "01f1ba72e89cab23d80e004174d9bfba2f2b64624d423603cc2bf858280fe5a3"
+    },
+    {
+      "path": "test_pair_metrics.py",
+      "bytes": 1922,
+      "sha256": "5987458b4deb70616bd7bb0ede87618af3f968d4428ad52a9fd9af18e05e7480"
+    },
+    {
+      "path": "test_progress.py",
+      "bytes": 2646,
+      "sha256": "91f5d12b6e0c849de6138a952236f7cacc460e6e08c57deb52e5cad922dbca25"
+    },
+    {
+      "path": "test_rocblas_runtime.py",
+      "bytes": 2307,
+      "sha256": "4e81a4716e4df6853e1d557ad60fdbfa27e85b2913977d0d976b17b78a7fbd7f"
+    },
+    {
+      "path": "test_vae_silu.py",
+      "bytes": 6797,
+      "sha256": "d221229976e4bc89a2f7413f3fdf10bb93740b6f227056894a3957f1775f6bb6"
+    },
+    {
+      "path": "trio_observer_base.py",
+      "bytes": 7622,
+      "sha256": "69e13c2068e277a6bf955cf6c4f7947e8614df6e1f54b4e8129a4014eb769281"
+    },
+    {
+      "path": "v5_reference.py",
+      "bytes": 16038,
+      "sha256": "21e55dd946de54586f4b871f296b15b58729e646ddcb5057bd548f0206065e69"
+    },
+    {
+      "path": "vae_silu_bridge.py",
+      "bytes": 3933,
+      "sha256": "6732b3012225392477ccb59b28a17d008d7d5fede0eefc5671343864fbd7dd6c"
+    },
+    {
+      "path": "vae_silu_contract.py",
+      "bytes": 2022,
+      "sha256": "072a8ca278579df9b49789e8c7b653b1db25226eec50b9d1f8e9546b15cdefd3"
+    },
+    {
+      "path": "vae_silu_inventory.py",
+      "bytes": 1715,
+      "sha256": "f741d0aae5d54fda24cfe1c6b1e0ec51684abe7736651c8559a5814adff860cf"
+    },
+    {
+      "path": "vae_silu_preflight.py",
+      "bytes": 2790,
+      "sha256": "4b345ed2a15d25e69d1a2c750e1229efd2bd5eca49e95e957664895f33ffcd74"
+    }
+  ],
+  "parent_source_changes": [
+    {
+      "path": "README.md",
+      "parent_sha256": "746418427eef5e1284416f76d1bd00b848c5d682e105d9cb912884366b6fc766",
+      "sha256": "5f08659248d14a97ef989c812a66ffa44979e2901ea58fa1c266bfe6c4428a71"
+    },
+    {
+      "path": "bootstrap_template.py",
+      "parent_sha256": "e176db5601fd59108849367803831ac6a31d5a24e65a60740a7057d10fbd1dd5",
+      "sha256": "8d09bfbfe48ff9777c426c962c0133f21572c1f51f34fe9bff2e1fcfa06f20ba"
+    },
+    {
+      "path": "cpu_check.py",
+      "parent_sha256": "1c055bd99046244482af0de3823c32bc74021f404472bb009c61e0874a6a9f60",
+      "sha256": "a57909f25991444ebd13e269306edcee42e756ed4969ed5d23841786ea33e992"
+    },
+    {
+      "path": "model_wrapper.py",
+      "parent_sha256": "725bcf265eca8d6261d024ae416b8ccd60ee45859de779944a3e954308cc0c10",
+      "sha256": "7ba903f012384190d8cad3e3f36a198c443c930f26a226a06b90090f00bf0d32"
+    },
+    {
+      "path": "progress.py",
+      "parent_sha256": "4c69f0cdcfc1b681cbee018dd5776b3b0192f53d4c134c2f1550acd563747d02",
+      "sha256": "cb716ec57ecae719726cc5e2462021e187079d86ff66f97bf94b0de3c8e87fdc"
+    },
+    {
+      "path": "review_remote.py",
+      "parent_sha256": "b8b92aa20352596b7616438ad603f33c5ac03b240dcc827660ac9de32c3bf8a3",
+      "sha256": "e2a5af9b2b53472e33059ec302e8212bec90be11a73c9e1a84bf4072b50e15ad"
+    },
+    {
+      "path": "staging.py",
+      "parent_sha256": "295a55f10e042c90d2c0df00a563e4320c34c8bf508cfb15a6b0c25345a86fb8",
+      "sha256": "4666e151e119ce459a6e2cb7e7daf66fbddfda6029ff884a1e8c28bbdc2c32ed"
+    },
+    {
+      "path": "supervisor.py",
+      "parent_sha256": "a465a8d5e9d789ddf8552abc985b74faf3f69cbd9ca3ace554c62a798e20a5a6",
+      "sha256": "17b0cd2b202e522dc800ae47147837eab4a58eab422cf40bf20c383668738301"
+    }
+  ],
+  "existing_six_device_objects_changed": false,
+  "device_objects_changed": true,
+  "core_changed": true,
+  "legacy_mha_removed_from_new_build": true,
+  "model_python_changed": false,
+  "model_weights_changed": false,
+  "training_executed": false,
+  "preliminary_admission_passed": false,
+  "complete_model_ninetoothed_migration": false,
+  "actual_new_core_model_executed_locally": false,
+  "new_mha_component_gpu_verified": true
+}

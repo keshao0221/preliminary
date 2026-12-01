@@ -1,4 +1,14 @@
-work/
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+/work/
+/build/
+/dependencies/*
+!/dependencies/build/
+!/dependencies/build/build_tools.zip
+outputs/
+weights/
 .DS_Store
+Thumbs.db
+*.tmp

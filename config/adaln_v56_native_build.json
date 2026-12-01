@@ -1,0 +1,42 @@
+{
+  "status": "LOCAL_H3_V56_NATIVE_EXTENSION_BUILT",
+  "verification": "STATIC_ELF_AUDIT_AFTER_LINK",
+  "local_run_id": "local_adaln_v56_elf_audit_20261201T093215Z",
+  "started_utc": "2026-12-01T09:32:15.740558+00:00",
+  "finished_utc": "2026-12-01T09:32:15.889729+00:00",
+  "wall_seconds": 0.14099999982863665,
+  "gpu_executed": false,
+  "actual_model_executed": false,
+  "extension_name": "_infinilm.cpython-311-x86_64-linux-gnu.so",
+  "extension_sha256": "068cd1087202cef634430dc5fcbb0ae9211e93493525d2be6f8df6c311f672ed",
+  "extension_bytes": 7503144,
+  "original_build_id": "local_adaln_v56_native_20261201T092538Z",
+  "original_build_report_sha256": "0d29bcbdd6dc97e99cbb74a1c37095f23d80c14fe96c16bff3efdd1b387439bb",
+  "original_build_status": "FAILED",
+  "same_direct_dependencies_as_portable": true,
+  "direct_dependencies": [
+    "libinfinicore_cpp_api.so",
+    "libinfiniop.so",
+    "libinfiniccl.so",
+    "libstdc++.so.6",
+    "libm.so.6",
+    "libgcc_s.so.1",
+    "libc.so.6",
+    "ld-linux-x86-64.so.2"
+  ],
+  "added_dynamic_symbol_versions": [
+    [
+      "libc.so.6",
+      "GLIBC_2.3.4"
+    ],
+    [
+      "libstdc++.so.6",
+      "GLIBCXX_3.4.9"
+    ]
+  ],
+  "current_core_sha256": "ab4240894cfd0c686df3303a790c9c82331cd1603dd71092b21da1d771372db4",
+  "resolved_infini_symbols": 166,
+  "image": "harbor.sourcefind.cn:5443/dcu/admin/base/pytorch@sha256:05bb498a89d1828af64b16c946cc49569e7bb1f0d8fe6e4fff2f1f89163c66c8",
+  "patched_source_sha256": "57bf4929ee21bedd96a7c6794b28ef3294a2b093de61f7f5a205cbafd4b183af",
+  "header_sha256": "3e72ada9af7f75fe04d97457bc290e17346bc16d97c781ce884bc9abcc8a7d0d"
+}

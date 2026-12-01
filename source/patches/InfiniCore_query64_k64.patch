@@ -1,0 +1,58 @@
+--- a/src/infinicore/ops/multi_head_attention/hygon/mha_native_hygon.cc
++++ b/src/infinicore/ops/multi_head_attention/hygon/mha_native_hygon.cc
+@@ -4,6 +4,7 @@
+ #include <infinicore/context/context.hpp>
+ #include "mha_layout.hpp"
+ #include "kernel_metadata.hpp"
++#include "query_tile_metadata.hpp"
+ #include <cstdlib>
+ #include <dlfcn.h>
+ #include <mutex>
+@@ -42,7 +43,9 @@
+     if(!std::isfinite(scale))throw std::invalid_argument("Nine MHA scale must be finite");
+     const char *root=std::getenv("INFINICORE_NINETOOTHED_MHA_ROOT");
+     if(!root||!root[0])throw std::runtime_error("Nine MHA root required; handwritten legacy MHA disabled");
+-    return new Planned{graph::GraphTensor(out),graph::GraphTensor(q),graph::GraphTensor(k),graph::GraphTensor(v),minimax_nine_mha::layout(shapes,strides),scale,causal,dtype,root};
++    auto selected_layout=minimax_nine_mha::layout(shapes,strides);
++    selected_layout.grid=minimax_nine_mha::choose_kernel(selected_layout,dtype).grid;
++    return new Planned{graph::GraphTensor(out),graph::GraphTensor(q),graph::GraphTensor(k),graph::GraphTensor(v),selected_layout,scale,causal,dtype,root};
+ }
+ void run(void *opaque) {
+     auto &p=*static_cast<Planned *>(opaque);if(!p.layout.grid)return;
+@@ -50,10 +53,10 @@
+     minimax_nine_mha::reject_alias(p.layout,data,p.dtype==0?4:2);
+     if(context::getDevice()!=p.out->device())context::setDevice(p.out->device());
+     minimax_nine_mha::Arguments args(p.layout,data,p.scale,p.causal);
+-    const std::array<const char *,3> names{"f32","f16","bf16"};
+-    auto binary=p.root+"/tile"+std::to_string(p.layout.tile)+"/kernels/"+names[p.dtype]+"/kernel.hsaco";
++    const auto choice=minimax_nine_mha::choose_kernel(p.layout,p.dtype);
++    auto binary=p.root+"/"+choice.relative_binary;
+     int64_t meta[11]={p.layout.batch,p.layout.nq,p.layout.nk,p.layout.hq,p.layout.hk,p.layout.dim,int64_t(p.causal),p.layout.strides[1][2],p.layout.strides[2][2],p.layout.strides[3][2],p.layout.strides[0][2]};
+-    auto &host=runtime(p.root);const auto shared=minimax_nine_mha::shared_bytes(p.layout.tile,p.dtype);
++    auto &host=runtime(p.root);const auto shared=choice.shared;
+     if(host.launch(binary.c_str(),p.layout.grid,shared,p.layout.tile,p.dtype,meta,context::getStream(),args.values.data()))throw std::runtime_error(std::string("Nine MHA launch failed: ")+host.error());
+ }
+ void cleanup(void **p){delete static_cast<Planned *>(*p);*p=nullptr;}
+--- /dev/null
++++ b/src/infinicore/ops/multi_head_attention/hygon/query_tile_metadata.hpp
+@@ -0,0 +1,20 @@
++#pragma once
++// Host dispatch metadata only. Both numerical paths are Nine-generated.
++#include "mha_layout.hpp"
++#include "kernel_metadata.hpp"
++#include <string>
++
++namespace minimax_nine_mha {
++struct KernelChoice { unsigned query_block,grid,shared;std::string relative_binary; };
++inline KernelChoice choose_kernel(const Layout &p,int dtype) {
++    if(dtype<0||dtype>2)throw std::invalid_argument("MHA dtype metadata");
++    const bool candidate=dtype==2&&p.dim==128;
++    const unsigned query_block=candidate?64:16;
++    const auto grid=mul(mul(p.batch,p.hq),(p.nq+query_block-1)/query_block);
++    if(grid>UINT32_MAX/256)throw std::invalid_argument("MHA selected grid overflow");
++    const char *names[3]={"f32","f16","bf16"};
++    std::string binary=candidate?"query64_key64_d128/kernels/bf16/kernel.hsaco":
++        "tile"+std::to_string(p.tile)+"/kernels/"+names[dtype]+"/kernel.hsaco";
++    return {query_block,static_cast<unsigned>(grid),candidate?16384:shared_bytes(p.tile,dtype),binary};
++}
++}

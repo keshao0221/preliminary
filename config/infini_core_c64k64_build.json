@@ -1,0 +1,97 @@
+{
+  "status": "REGISTERED_QUERY64_K64_CORE_BUILT_CPU_GPU_PENDING",
+  "frozen_native_source_sha256": "1b6207f1638214ac7e8a89ca0aea0957a49fd2b5df89ea260ea45e643a58274c",
+  "parent_source_files_checked": 5769,
+  "selection": "BF16_AND_HEAD_DIM_EXACTLY_128",
+  "other_types_and_dimensions": "ORIGINAL_NINE_QUERY16",
+  "numerical_objects_unchanged_since_component": true,
+  "query_block": 64,
+  "key_block": 64,
+  "threads": 256,
+  "candidate_kernel_sha256": "7f901516c3dfae67243ff96802192e7aaff43582d2a668d25a651c972f265a9f",
+  "legacy_numerical_markers_absent": true,
+  "platform_compilation_required": false,
+  "gpu_executed": false,
+  "model_executed": false,
+  "commands": [
+    {
+      "name": "configure",
+      "command": [
+        "/tmp/minimax_preliminary_clean_build_20261104/build_tools/tools/bin/xmake",
+        "f",
+        "-y",
+        "-m",
+        "release",
+        "--hygon-dcu=y",
+        "--hygon-arch=gfx936",
+        "--cuda=/opt/dtk/cuda/cuda",
+        "--ccl=y",
+        "--aten=y",
+        "--cpu=y",
+        "--omp=y"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "core_build",
+      "command": [
+        "/tmp/minimax_preliminary_clean_build_20261104/build_tools/tools/bin/xmake",
+        "build",
+        "-y",
+        "-j",
+        "2",
+        "infinicore_cpp_api"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "bridge_build",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-shared",
+        "-fPIC",
+        "-I/tmp/minimax_r1_20261104/mha_query64_k64_registered_build_v1/InfiniCore/include",
+        "-I/tmp/minimax_r1_20261104/mha_query64_k64_registered_build_v1/InfiniCore/src/infinicore/ops/multi_head_attention/hygon",
+        "/tmp/minimax_r1_20261104/mha_query64_k64_registered_build_v1/source/test_bridge.cpp",
+        "-L/tmp/minimax_r1_20261104/mha_query64_k64_registered_build_v1",
+        "-linfinicore_cpp_api",
+        "-Wl,-rpath,$ORIGIN",
+        "-o",
+        "/tmp/minimax_r1_20261104/mha_query64_k64_registered_build_v1/libminimax_nine_mha_test.so"
+      ],
+      "returncode": 0
+    }
+  ],
+  "patch_sha256": "340b4f9e6679f9267fd5585af01cc4611b281c049a46b1ea76dc14ad455b1347",
+  "libraries": [
+    {
+      "path": "libinfinicore_cpp_api.so",
+      "bytes": 13567816,
+      "sha256": "ab4240894cfd0c686df3303a790c9c82331cd1603dd71092b21da1d771372db4"
+    },
+    {
+      "path": "libminimax_nine_mha_test.so",
+      "bytes": 46648,
+      "sha256": "970a8ae2d7ee2be1b11c992c0e743116c3989d087b72cb5ad05590ae86134e62"
+    }
+  ],
+  "sources": [
+    {
+      "path": "mha_native_hygon.cc",
+      "sha256": "9f0d33f9d1d9e0079de154bdb26479994e1a3c5b2a6f52a798663d09cf9abe7c"
+    },
+    {
+      "path": "query_tile_metadata.hpp",
+      "sha256": "cfc87563db6a2c75bfbd102885c36010b6932a9237714d0dd7f90ce0f606c69b"
+    },
+    {
+      "path": "test_bridge.cpp",
+      "sha256": "1fd8a58e0f3c75125343d4c2641a07de1d39ad572478aa264c4018aea01a1527"
+    }
+  ]
+}

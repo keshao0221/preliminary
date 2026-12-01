@@ -1,0 +1,14 @@
+{
+  "entry_name": "run.py",
+  "entry_sha256": "137bc4a5a67b6537067bfad2401c5274ecd920c250cc28efb15ac4e34b25c43a",
+  "project_bundle_sha256": "07813acfa6be874953a124f89c8322df561c2188cf8e0b64537baae7519017e3",
+  "portable_bundle_sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946",
+  "image_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+  "tested_run_id": "final_fl2va_20261201T141710Z_162ad329",
+  "note": "run.py uses the tested V2 entry content; only the filename changed. The SHA is retained for provenance; rebuilt artifacts are not required to match it.",
+  "entry_bytes": 71638,
+  "original_bundle_sha256": "4a1cd5ec335fef9496ff94bc26cd832f3139301aa283a5c7efa92be80045389f",
+  "original_entry_sha256": "999ec7c3dd69be685eb5c081c8e4bb94974ed1e6723f67a33c3767f114d0d94e",
+  "original_manifest_sha256": "c3e5c06657ff5b3e0fabc1b82b5b8f0c5660667333ec3fe2c2d6d37071df2291",
+  "template_sha256": "593fd504aa9b887e3121a29e1f30c848e0122c80128b95739f70c5d423fe95d1"
+}

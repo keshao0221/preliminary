@@ -1,0 +1,74 @@
+[
+  {
+    "role": "portable",
+    "name": "minimax_h3_portable_v1.zip",
+    "bytes": 110893566,
+    "sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_h3_portable_v1.zip"
+  },
+  {
+    "role": "parent_ordered",
+    "name": "minimax_h3_order_integration_v1.zip",
+    "bytes": 2093185,
+    "sha256": "11deff8ad018c350b511ec0821457a59e94dd5a982ff0384fb36cb35722a133d",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_h3_order_integration_v1.zip"
+  },
+  {
+    "role": "cast",
+    "name": "minimax_ninetoothed_cast_gfx936_v1.zip",
+    "bytes": 9304937,
+    "sha256": "18544b574bb8d07b26ca2d1f495fee38f4e28c541bddd0c94a64596e64acff68",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_cast_gfx936_v1.zip"
+  },
+  {
+    "role": "rotary",
+    "name": "minimax_ninetoothed_h3_rotary_gfx936_v1.zip",
+    "bytes": 9099890,
+    "sha256": "f7f841fb7029e0df4b4017a1ed0f8463c8410af84b57a1bd052ac3b38fc85ad1",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_h3_rotary_gfx936_v1.zip"
+  },
+  {
+    "role": "mrope",
+    "name": "minimax_ninetoothed_mrope_gfx936_v1.zip",
+    "bytes": 8336626,
+    "sha256": "0574247d2ee6df3591065539a080ca3aae530b40228248bf17345753097116e9",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_mrope_gfx936_v1.zip"
+  },
+  {
+    "role": "silu",
+    "name": "minimax_ninetoothed_silu_gfx936_v1.zip",
+    "bytes": 8528103,
+    "sha256": "771af6e2f611f2ff5b69600bb0691dfdac62fe787020544b26d09a4be8af4ba9",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_silu_gfx936_v1.zip"
+  },
+  {
+    "role": "swiglu",
+    "name": "minimax_ninetoothed_swiglu_gfx936_v1.zip",
+    "bytes": 8734479,
+    "sha256": "6379fb417d98a619625ae0d9e9a88bde24a37163f38778379d40472f3430b103",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_swiglu_gfx936_v1.zip"
+  },
+  {
+    "role": "rms",
+    "name": "minimax_ninetoothed_rms_norm_gfx936_v2.zip",
+    "bytes": 9325993,
+    "sha256": "2667c93e873374ed5a70258d1bdfa57a78b8340047864e58878d7f902fe9e799",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_rms_norm_gfx936_v2.zip"
+  },
+  {
+    "role": "mha",
+    "name": "minimax_ninetoothed_mha_gfx936_v1.zip",
+    "bytes": 8629199,
+    "sha256": "431f865a0b0331f953c66f57531f5a52edb602236cc6b44d765f9de63101685b",
+    "matches_actual_model_configuration": true,
+    "package_path": "dependencies/runtime/minimax_ninetoothed_mha_gfx936_v1.zip"
+  }
+]

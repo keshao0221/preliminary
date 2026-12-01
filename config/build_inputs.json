@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "build_tools.zip": {
+      "path": "dependencies/build/build_tools.zip",
+      "sha256": "7583e972c492b7cdc8472dc1d2bfa6140b817e537c1b7dfca9163e86e22b932e",
+      "bytes": 2709347
+    },
+    "python_cp311.zip": {
+      "path": "dependencies/build/python_cp311.zip",
+      "sha256": "d85ce71997436723fc31e721cabdbfb2bb58e306ece731cec22ef452bc3f7fef",
+      "bytes": 95819493
+    },
+    "openmp_recipe.lua": {
+      "path": "dependencies/build/openmp_recipe.lua",
+      "sha256": "d302e401ec2f838cfe00c72ffa7894ef1a8ff25007516e488b68fe4cc6a20dc5",
+      "bytes": 5008
+    },
+    "ninetoothed_toolchain.zip": {
+      "path": "dependencies/build/ninetoothed_toolchain.zip",
+      "sha256": "0b23157d4aacdbc1fd787b311299c87d70f5b0852966a01dcaa6d7b2e63a7881",
+      "bytes": 123802332
+    }
+  },
+  "native_sources_sha256": "1b6207f1638214ac7e8a89ca0aea0957a49fd2b5df89ea260ea45e643a58274c",
+  "base_image": "harbor.sourcefind.cn:5443/dcu/admin/base/pytorch@sha256:05bb498a89d1828af64b16c946cc49569e7bb1f0d8fe6e4fff2f1f89163c66c8",
+  "python": "3.11",
+  "torch": "2.9.0+das.opt1.dtk2604",
+  "hip": "6.3.26093",
+  "target": "gfx936",
+  "cxx11_abi": 1,
+  "final_native": {
+    "extension_name": "_infinilm.cpython-311-x86_64-linux-gnu.so",
+    "extension_sha256": "068cd1087202cef634430dc5fcbb0ae9211e93493525d2be6f8df6c311f672ed",
+    "note": "V56 extension is built by --stage v56; the platform run uses the pinned project ZIP."
+  }
+}

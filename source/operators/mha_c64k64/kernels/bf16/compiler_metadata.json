@@ -1,0 +1,52 @@
+{
+  "allow_flush_denorm": false,
+  "allowed_dot_input_precisions": [
+    "ieee"
+  ],
+  "arch": "gfx936",
+  "backend_name": "hip",
+  "cluster_dims": [
+    1,
+    1,
+    1
+  ],
+  "debug": false,
+  "default_dot_input_precision": "ieee",
+  "deprecated_fp8_dot_operand_dtypes": [],
+  "enable_fp_fusion": false,
+  "extern_libs": [
+    [
+      "ocml",
+      "/tmp/minimax_preliminary_clean_build_20261104/toolchain_site/triton/backends/amd/lib/ocml.bc"
+    ],
+    [
+      "ockl",
+      "/tmp/minimax_preliminary_clean_build_20261104/toolchain_site/triton/backends/amd/lib/ockl.bc"
+    ]
+  ],
+  "hash": "ca5ec79d012c0415d6ac13f3fee7bb8cc4449d63ffedde072546fb2d2df6729b",
+  "instrumentation_mode": "",
+  "kpack": 1,
+  "launch_cooperative_grid": false,
+  "matrix_instr_nonkdim": 0,
+  "max_num_imprecise_acc_default": 0,
+  "name": "minimax_nine_mha",
+  "num_ctas": 1,
+  "num_stages": 1,
+  "num_warps": 4,
+  "profile_scratch_align": 1,
+  "profile_scratch_size": 0,
+  "sanitize_overflow": true,
+  "schedule_hint": "none",
+  "shared": 16384,
+  "supported_fp8_dtypes": [
+    "fp8e4b8",
+    "fp8e4nv",
+    "fp8e5",
+    "fp8e5b16"
+  ],
+  "target": "GPUTarget(backend='hip', arch='gfx936', warp_size=64)",
+  "triton_version": "3.5.1",
+  "warp_size": 64,
+  "waves_per_eu": 1
+}

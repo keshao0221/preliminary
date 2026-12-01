@@ -1,0 +1,636 @@
+{
+  "release_id": "RESIDENT_H3_ADALN_AB_V56",
+  "parent_outer_sha256": "25d76ea4a341f98f1f62d92de59908e5edbf7552b8d7abf1647db8efbc852495",
+  "parent_sync_sha256": "da11dd7a7bed93b7e1dbc527fb3d62e14d90094dab98bc972161b0342af18782",
+  "files": [
+    {
+      "path": "build_provenance/local_build_report.json",
+      "bytes": 1656,
+      "sha256": "a5b2b0ed2e52677f32e4bede1e52ecaab94da1868393b24c5749b8b0d9c9f8ac"
+    },
+    {
+      "path": "build_provenance/torch_stream_launch.cpp",
+      "bytes": 2260,
+      "sha256": "12a3356b192e2447cda9f83d3a821c195470ce525a872e73b894e98f82ad754b"
+    },
+    {
+      "path": "candidate_build/build_model.py",
+      "bytes": 8656,
+      "sha256": "775dfa5f825d5e3084a14ebd0a62a955a729eeefb478c13febc92a9c836ed69e"
+    },
+    {
+      "path": "candidate_build/staging.py",
+      "bytes": 375,
+      "sha256": "24491a9ce8e5df4df3724b0bee46477e2de3f577c50175b8f3fc87b7d4a77299"
+    },
+    {
+      "path": "candidate_build/test_tile32_contract.py",
+      "bytes": 3290,
+      "sha256": "6ca5780f1d948805c78f5f8f78d4290486221cacceaf6a5d9b3ef8e51116557b"
+    },
+    {
+      "path": "candidate_build/tile32_materialize.py",
+      "bytes": 3198,
+      "sha256": "c2732262ef6b078a1ebcb05f1707b10a0d1c6e1c5e5df4e4b8c769f141f806d3"
+    },
+    {
+      "path": "candidate_build/tile32_native.py",
+      "bytes": 608,
+      "sha256": "dbc3325740b805c564b4bc5e90068ddc541a9bc19b43405ba59feae496c2a395"
+    },
+    {
+      "path": "candidate_build/tile32_overlay.py",
+      "bytes": 5291,
+      "sha256": "a3bd17161476da5ea6c240ae1a8be9b3b8f37a31dda510bf28451cb9b68a883e"
+    },
+    {
+      "path": "candidate_build_v2/build_cache_host.py",
+      "bytes": 2784,
+      "sha256": "ff0a18ba12611df81d84ac7bdf7960e3a3d8b136b9ac1a520101ab2ab780a3cc"
+    },
+    {
+      "path": "candidate_build_v2/build_v2.py",
+      "bytes": 14433,
+      "sha256": "efe8dbfe54e9c455b2a148df9ac1042c3286951dbeb7b8118ef76401a48e342a"
+    },
+    {
+      "path": "candidate_build_v2/cache_host_stub_test.cpp",
+      "bytes": 1763,
+      "sha256": "cc0933b7474a00941cacd9d691527b2ae0cdc8c1295c10b63ae823fac13b2178"
+    },
+    {
+      "path": "candidate_build_v2/hip_stub.h",
+      "bytes": 1036,
+      "sha256": "c8c5fdd1193bd825035078198223bb0392d73a8d2a04926c3bd0eff92ef9321f"
+    },
+    {
+      "path": "candidate_build_v2/mha_cache_probe.py",
+      "bytes": 1790,
+      "sha256": "02855fd846e3c54ce7473da98ad506ea0c8f3a5fb706aab405ac578be4247767"
+    },
+    {
+      "path": "candidate_build_v2/test_cache_policy.py",
+      "bytes": 4986,
+      "sha256": "f44e61041482c4f5425066ab5c08544b3bcbf2aa124850fb9da9f80cd52909ed"
+    },
+    {
+      "path": "development/multicase/cases.py",
+      "bytes": 3950,
+      "sha256": "07fda43d7f4633cb46013885eed2b98e98fe0616a92ede1137f66d60d491272e"
+    },
+    {
+      "path": "development/multicase/launch_group.py",
+      "bytes": 1883,
+      "sha256": "88a49c0229b99d115f578a318939ef16dd828842ff7a2122790040235dc21b0b"
+    },
+    {
+      "path": "development/multicase/materialize.py",
+      "bytes": 6690,
+      "sha256": "6775eb28629af7b2a1b00f698f6fdaf097adf6a4f4874b71094bdd57d30d854e"
+    },
+    {
+      "path": "development/multicase/process_control.py",
+      "bytes": 3626,
+      "sha256": "d4ed859e32a067af6cbcd0d6df6046d6845f3d67957ad7322470f30747d822fa"
+    },
+    {
+      "path": "development/multicase/review_one.py",
+      "bytes": 3951,
+      "sha256": "18ff8afda392770a777a4017171427f699a393e7bdf0e0ac9662665fc2e4f3af"
+    },
+    {
+      "path": "development/multicase/run_cases.py",
+      "bytes": 9816,
+      "sha256": "df1fba907006410f92ca4b27c1b187b0557973374599c1503eda429d0bed28ee"
+    },
+    {
+      "path": "development/multicase/run_one.py",
+      "bytes": 2388,
+      "sha256": "25f8a245a3bd00e0f4e5935f2dffd5572c1fc1f2e49c4959a8b8de336db35b63"
+    },
+    {
+      "path": "development/multicase/tile64_materialize.py",
+      "bytes": 3785,
+      "sha256": "3c1d69f1aa6d67624ccda533f479eeb6f8583d97e73726962a04a59b513a0e71"
+    },
+    {
+      "path": "development/runtime/cache_host_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "development/runtime/cache_host_build_report.json",
+      "bytes": 1047,
+      "sha256": "27a2ded0b91e653e856799c5b284d0463c8ea1e743f69a4bcde87a2ec0653538"
+    },
+    {
+      "path": "development/runtime/cache_host_cpu_stub_report.json",
+      "bytes": 102,
+      "sha256": "dcbdfcd4dbd3aa781cda60978c9ca932699bfef88838fbf38f0744f0cb5e2c77"
+    },
+    {
+      "path": "development/runtime/cache_host_host_runtime_cache.cpp",
+      "bytes": 2871,
+      "sha256": "2a288ee0d84ade786db387de5c47a5d9be48eccf89a0741b29288b37d9453576"
+    },
+    {
+      "path": "development/runtime/cache_host_runtime.so",
+      "bytes": 29288,
+      "sha256": "e9b2b644c40a2e65c741b7686c201f4a493add2a7aaf5aae89632b18653ede96"
+    },
+    {
+      "path": "development/runtime/case_contract.py",
+      "bytes": 2910,
+      "sha256": "947669814724fd1e1c5e8102db6b3e8d35d94fa02a5798caa96ac469465d2e1c"
+    },
+    {
+      "path": "development/runtime/configured_case.py",
+      "bytes": 4069,
+      "sha256": "987b9847c3acec45cd391fbf8623c3dd7993a79012e97ce02daba6388c43161b"
+    },
+    {
+      "path": "development/runtime/decode_phase_contract.py",
+      "bytes": 3032,
+      "sha256": "113145d19d211721d58b134b65416d02aa85fd5ec55a979463fd9660275ea58f"
+    },
+    {
+      "path": "development/runtime/decode_phase_runtime.py",
+      "bytes": 4435,
+      "sha256": "1c0dc0aacec618ad7221b3ac4b5af84d922e010f4b268570185d951d776ead39"
+    },
+    {
+      "path": "development/runtime/event_bridge.py",
+      "bytes": 4980,
+      "sha256": "1b189cd39c44b882b8e3090125b87a6cc15bcfcdee1f949fe4694f5e545fd5d2"
+    },
+    {
+      "path": "development/runtime/failed_first_h3.json",
+      "bytes": 9265,
+      "sha256": "c6c9367234677bd8c90af6f51ed1fdee3710520d50800ec62c9f5fa63c073f9a"
+    },
+    {
+      "path": "development/runtime/host_diagnostics.py",
+      "bytes": 12381,
+      "sha256": "ea7558c84333bfa960bcad0575bd16c392135369885c63be92dfeedf773de2a1"
+    },
+    {
+      "path": "development/runtime/inventory.py",
+      "bytes": 1274,
+      "sha256": "d5d98fdbe8bf6ab8c8cc9be7d7a8a3d1de727ccd1a2483d993bcbb3bc696a764"
+    },
+    {
+      "path": "development/runtime/libminimax_silu_torch_stream_v42.so",
+      "bytes": 31464,
+      "sha256": "249ae9c78146f1a9ea58ab075fde5dfb282ca8df997073cb0b7686a3c7b845ed"
+    },
+    {
+      "path": "development/runtime/local_check.py",
+      "bytes": 12697,
+      "sha256": "23fdff0a83cbb8833de50a4903aed662c4b08aefdc38ad1909c04cea8801e316"
+    },
+    {
+      "path": "development/runtime/mha_cache_probe.py",
+      "bytes": 1796,
+      "sha256": "77c94177bb940798d1b8938fc565cf259051cdebc21164daa9b8536eda9ef012"
+    },
+    {
+      "path": "development/runtime/mha_component_reviewer.py",
+      "bytes": 11438,
+      "sha256": "3c2cd1dab2d96b55a63fc14c63c5e1a603dd349415733cecf99bc772c9ab2714"
+    },
+    {
+      "path": "development/runtime/mha_contract.py",
+      "bytes": 5448,
+      "sha256": "74198030d1ff94914b5b054cae53c79599d415491fd8980e292f22ed3c681b0f"
+    },
+    {
+      "path": "development/runtime/mha_model_observer.py",
+      "bytes": 4105,
+      "sha256": "7e309f3642a547c7e8cc91f12f7fd5879ec6dd5812d3f1d480e923963d2ad610"
+    },
+    {
+      "path": "development/runtime/mha_preflight.py",
+      "bytes": 2203,
+      "sha256": "d2ba62fc25ad91aaf6aa8c34e028ba7dda1f04693ec590ef55969d1dcc79f9eb"
+    },
+    {
+      "path": "development/runtime/model_wrapper.py",
+      "bytes": 29816,
+      "sha256": "5de05705f61817e98a73192ad699ade70df567558ba743f08c949fb1033f7d96"
+    },
+    {
+      "path": "development/runtime/phase_bridge.py",
+      "bytes": 5218,
+      "sha256": "0bfc3e6ff53e8093d0092515d5fd9ade39403c7ca07cc41ba8c7f258d2a8458d"
+    },
+    {
+      "path": "development/runtime/platform_runtime.py",
+      "bytes": 2846,
+      "sha256": "f40de85341a4c6f87faeda876ffb5a1bf805082a0938d06b0172111077d9b150"
+    },
+    {
+      "path": "development/runtime/registered_acceptance.json",
+      "bytes": 2466,
+      "sha256": "da887147777a4bc6a2b700db3a6b781e012a174eead0edcfb046ba42ae125bd5"
+    },
+    {
+      "path": "development/runtime/registered_core_release.zip",
+      "bytes": 4624064,
+      "sha256": "ce7410ebfb12f9cd626f8eaf1d8339e859aa807200faeb3b1ce73c3d2f80554a"
+    },
+    {
+      "path": "development/runtime/resident_model.py",
+      "bytes": 14783,
+      "sha256": "a839d2b995108230cdf498288a0884335bb430a5fa83130e5a2748a9b279e61e"
+    },
+    {
+      "path": "development/runtime/resident_review.py",
+      "bytes": 5222,
+      "sha256": "ccd8d4331ce0d22917c4feb7584426ce9100b20351b29c5818a80ae619820b0b"
+    },
+    {
+      "path": "development/runtime/resident_vae_ab.py",
+      "bytes": 3965,
+      "sha256": "3afd3ec360cf5b6896b7b3c5e4e0bb2f6df8651c23425cfadc904fc8364adcd0"
+    },
+    {
+      "path": "development/runtime/review_remote.py",
+      "bytes": 20242,
+      "sha256": "26d7afeaa885c0a413f7654ca5bc7c4b39ae9e2404d551db308b913f4c77328a"
+    },
+    {
+      "path": "development/runtime/staging.py",
+      "bytes": 375,
+      "sha256": "01ba39386b36729236ebc26a0d4c211c245c74f4d1dcb69e0d15df0feb65305d"
+    },
+    {
+      "path": "development/runtime/staging_parent.py",
+      "bytes": 7504,
+      "sha256": "1fd5cb8020493e84783713bc4c8f490e837630c26128dee2992c6c25a7af5acd"
+    },
+    {
+      "path": "development/runtime/supervisor.py",
+      "bytes": 6875,
+      "sha256": "70dc42e33ee03ff1c07b09b5cdbba4b48cfdfd02ad15cd0cd906843a55b72de6"
+    },
+    {
+      "path": "development/runtime/test_cache_policy.py",
+      "bytes": 5485,
+      "sha256": "eed7b6c777da07e0d581da663554d9a864dadc5e0e0709ba4f09889f511226d7"
+    },
+    {
+      "path": "development/runtime/test_tile64_contract.py",
+      "bytes": 3306,
+      "sha256": "e4d2c4978353e529b26b5fc505d0b4f34ab8f0256fee7c985a333f56524ecd47"
+    },
+    {
+      "path": "development/runtime/tile64_native.py",
+      "bytes": 609,
+      "sha256": "ff5f1a5b76329ccb89d5883d6ec070e21e82b4cf69dfd12cd19972a4ebb32141"
+    },
+    {
+      "path": "development/runtime/tile64_overlay.py",
+      "bytes": 6225,
+      "sha256": "11a8ef8773ab70cde71761c424153958e88b8aab0941508ef240344da1c50fe7"
+    },
+    {
+      "path": "development/runtime/torch_stream_silu.py",
+      "bytes": 7570,
+      "sha256": "a03de1826bce5dfeb5a284d5e5f945282725dd851daa64e5e3381249347c9a57"
+    },
+    {
+      "path": "development/runtime/vae_silu_bridge.py",
+      "bytes": 4343,
+      "sha256": "d304b405f0d7f770906da1765220807eced58c75fdef3611b78d64cd83da377d"
+    },
+    {
+      "path": "parent/config/runtime_dependencies.json",
+      "bytes": 2867,
+      "sha256": "7ceed79679f6cd02871fd6e74d1af3b40305aba6b0aab20a97ee4b2d924fcdef"
+    },
+    {
+      "path": "parent/config/runtime_identity.json",
+      "bytes": 533,
+      "sha256": "547bdbbd26906f25478393f1f653ae6d3c4387fc64928390d63ed52d4abbd702"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_h3_order_integration_v1.zip",
+      "bytes": 2093185,
+      "sha256": "11deff8ad018c350b511ec0821457a59e94dd5a982ff0384fb36cb35722a133d"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_cast_gfx936_v1.zip",
+      "bytes": 9304937,
+      "sha256": "18544b574bb8d07b26ca2d1f495fee38f4e28c541bddd0c94a64596e64acff68"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_h3_rotary_gfx936_v1.zip",
+      "bytes": 9099890,
+      "sha256": "f7f841fb7029e0df4b4017a1ed0f8463c8410af84b57a1bd052ac3b38fc85ad1"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_mha_gfx936_v1.zip",
+      "bytes": 8629199,
+      "sha256": "431f865a0b0331f953c66f57531f5a52edb602236cc6b44d765f9de63101685b"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_mrope_gfx936_v1.zip",
+      "bytes": 8336626,
+      "sha256": "0574247d2ee6df3591065539a080ca3aae530b40228248bf17345753097116e9"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_rms_norm_gfx936_v2.zip",
+      "bytes": 9325993,
+      "sha256": "2667c93e873374ed5a70258d1bdfa57a78b8340047864e58878d7f902fe9e799"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_silu_gfx936_v1.zip",
+      "bytes": 8528103,
+      "sha256": "771af6e2f611f2ff5b69600bb0691dfdac62fe787020544b26d09a4be8af4ba9"
+    },
+    {
+      "path": "parent/dependencies/runtime/minimax_ninetoothed_swiglu_gfx936_v1.zip",
+      "bytes": 8734479,
+      "sha256": "6379fb417d98a619625ae0d9e9a88bde24a37163f38778379d40472f3430b103"
+    },
+    {
+      "path": "parent/runtime/original_entry.py",
+      "bytes": 5774,
+      "sha256": "999ec7c3dd69be685eb5c081c8e4bb94974ed1e6723f67a33c3767f114d0d94e"
+    },
+    {
+      "path": "parent/runtime/original_integration_manifest.json",
+      "bytes": 54579,
+      "sha256": "c3e5c06657ff5b3e0fabc1b82b5b8f0c5660667333ec3fe2c2d6d37071df2291"
+    },
+    {
+      "path": "parent/runtime/runtime_template.zip",
+      "bytes": 1007213,
+      "sha256": "593fd504aa9b887e3121a29e1f30c848e0122c80128b95739f70c5d423fe95d1"
+    },
+    {
+      "path": "process_control.py",
+      "bytes": 3626,
+      "sha256": "d4ed859e32a067af6cbcd0d6df6046d6845f3d67957ad7322470f30747d822fa"
+    },
+    {
+      "path": "worker.py",
+      "bytes": 1298,
+      "sha256": "abdf511fea1fe1b8b89026be39889d4f846be78053d394af3e35740fb7a1be12"
+    },
+    {
+      "path": "adaln_v56_native/_infinilm.cpython-311-x86_64-linux-gnu.so",
+      "bytes": 7503144,
+      "sha256": "068cd1087202cef634430dc5fcbb0ae9211e93493525d2be6f8df6c311f672ed"
+    },
+    {
+      "path": "adaln_v56_native/native_build_report.json",
+      "bytes": 1661,
+      "sha256": "8055b51eba552f00f77f8362cd465fb08048ce48c4f02529c86dbf4437387b8b"
+    },
+    {
+      "path": "adaln_v56_native/sources/minimax_h3_transformer.cpp",
+      "bytes": 29217,
+      "sha256": "57bf4929ee21bedd96a7c6794b28ef3294a2b093de61f7f5a205cbafd4b183af"
+    },
+    {
+      "path": "adaln_v56_native/sources/adaln_native.hpp",
+      "bytes": 7679,
+      "sha256": "3e72ada9af7f75fe04d97457bc290e17346bc16d97c781ce884bc9abcc8a7d0d"
+    },
+    {
+      "path": "adaln_v56_native/sources/build_native.py",
+      "bytes": 8783,
+      "sha256": "11ac410e17f84641c403e275acc848cd28aff747b46ab34418732a8ca2317798"
+    },
+    {
+      "path": "adaln_v56_native/sources/audit_native.py",
+      "bytes": 6572,
+      "sha256": "509687b04b52a69830213628cf145685ed141580ac068d5465acb2a292da5bfe"
+    },
+    {
+      "path": "adaln_v56_native/kernels/variants.json",
+      "bytes": 2607,
+      "sha256": "22dbcb22f20ae7b1f3d3ac6e6cc2fedc753731abc933630eb5e538a5288fb7c6"
+    },
+    {
+      "path": "adaln_v56_native/kernels/local_build_report.json",
+      "bytes": 4263,
+      "sha256": "462957b0a42160ce6ee486a6bb6520c18eeb3bbd0bb4dbea83ed0429c406c264"
+    },
+    {
+      "path": "adaln_v56_native/kernels/sources/adaln_definition.py",
+      "bytes": 1049,
+      "sha256": "ebe2a5c046f0a25ca6f25d39505a159a4b1e1217c229aeca87af3eb3b67968ea"
+    },
+    {
+      "path": "adaln_v56_native/kernels/sources/build_local.py",
+      "bytes": 7286,
+      "sha256": "79ad188e496595062e2afad3b2067c9d41566a433984be2bf1a288be4ab29f23"
+    },
+    {
+      "path": "adaln_v56_native/kernels/sources/backend_compat.py",
+      "bytes": 1469,
+      "sha256": "db672a9fdf4592c4ea8b2f0493c2ad1a857d1cfd16a36c9ce3d09f0b0edd093b"
+    },
+    {
+      "path": "adaln_v56_native/kernels/adaln/kernel.hsaco",
+      "bytes": 9696,
+      "sha256": "dfcfedd8cad10a45403ed2e990e7ea4c679f0ea13a919e2319e0c9e9f0de93de"
+    },
+    {
+      "path": "adaln_v56_native/kernels/adaln/ninetoothed_generated.py",
+      "bytes": 6813,
+      "sha256": "c244eec701deefe643f641aee4bac468ef7fdd9b8c090c7acd3b33ca662f1ca7"
+    },
+    {
+      "path": "adaln_v56_native/kernels/adaln/compiler_metadata.json",
+      "bytes": 1220,
+      "sha256": "2b65e66862b5bae021230dbd242913742dd3c576ae38d1ae14403f304c90fbf0"
+    },
+    {
+      "path": "adaln_v56_native/kernels/gated_residual/kernel.hsaco",
+      "bytes": 9632,
+      "sha256": "d725f9930588f6fcf308f676665c24f6cad107f8459b0dec57ba4cdc935ba843"
+    },
+    {
+      "path": "adaln_v56_native/kernels/gated_residual/ninetoothed_generated.py",
+      "bytes": 6618,
+      "sha256": "368d21286b23729080bdc4ad2d981c0a560b9f575102f31009300e0df11bf711"
+    },
+    {
+      "path": "adaln_v56_native/kernels/gated_residual/compiler_metadata.json",
+      "bytes": 1229,
+      "sha256": "9e3d4565bdad167127f6ae9ee7045e8ab9cffd79c1896a15b0d2cbff19d499f6"
+    }
+  ],
+  "changed_existing_members": [
+    "development/multicase/materialize.py",
+    "development/runtime/model_wrapper.py"
+  ],
+  "added_runtime_members": [
+    "development/runtime/resident_model.py",
+    "development/runtime/resident_review.py",
+    "development/runtime/supervisor.py"
+  ],
+  "parent_frozen_supervisor_sha256": "17b0cd2b202e522dc800ae47147837eab4a58eab422cf40bf20c383668738301",
+  "numerical_device_members_changed": false,
+  "official_evaluation_modified": false,
+  "parent_release_sha256": "be853862b603c0e9e7d7901cf157e415680bfaed015f063b6a1848bb2debecb0",
+  "inherited_platform_host_files": [
+    "development/runtime/staging_parent.py",
+    "development/multicase/tile64_materialize.py",
+    "development/runtime/platform_runtime.py"
+  ],
+  "bundled_runtime_dependencies": 8,
+  "source_monolithic_release_sha256": "9eb63686a469824639b752cb39f6d8cd1b9fd3c222833f515a8b450a04799377",
+  "external_runtime_environment": {
+    "name": "minimax_h3_portable_v1.zip",
+    "sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946",
+    "bytes": 110893566
+  },
+  "resident_experiment": {
+    "parent_project_sha256": "f89015859e3e197a10d649f96386b52b957e4f2d56672cea3b813988c6c5e18b",
+    "successful_entry_sha256": "1524794b98b0dee06d735c13fa3632425452dbb1a82e775f1612d4d10221a64b",
+    "qualified_phase_package_sha256": "986638b2364b88029edd469a3094411498c413dd09036e68a92ad25275dbcf85",
+    "planned_requests": 8,
+    "numeric_device_objects_changed_by_experiment": false,
+    "changed_members": [
+      {
+        "path": "development/multicase/materialize.py",
+        "prior_sha256": "882a24c74457948bda5d6cc1774e446563187f986ed7d3c43316c4e09d2d265d",
+        "sha256": "4c9218be80d9e63b7d5fdf82f0a9bf23520d8c059abb5b86f9dd2ba912d83687"
+      },
+      {
+        "path": "development/runtime/decode_phase_contract.py",
+        "prior_sha256": null,
+        "sha256": "12b40e25eb94813c7c45d3524594deb0cfdcd670caafa8470b0dd12b3b7da22e"
+      },
+      {
+        "path": "development/runtime/decode_phase_runtime.py",
+        "prior_sha256": null,
+        "sha256": "1c0dc0aacec618ad7221b3ac4b5af84d922e010f4b268570185d951d776ead39"
+      },
+      {
+        "path": "development/runtime/event_bridge.py",
+        "prior_sha256": null,
+        "sha256": "1b189cd39c44b882b8e3090125b87a6cc15bcfcdee1f949fe4694f5e545fd5d2"
+      },
+      {
+        "path": "development/runtime/host_diagnostics.py",
+        "prior_sha256": "85dd43d060333f2ed9a51088bc8b1ad8d3ec9ed66b14c1543145de6f175cd59b",
+        "sha256": "ea7558c84333bfa960bcad0575bd16c392135369885c63be92dfeedf773de2a1"
+      },
+      {
+        "path": "development/runtime/model_wrapper.py",
+        "prior_sha256": "8737cd9c544bc67744152c0597f207a48ccb88418853df56105db52ab98fdfdd",
+        "sha256": "a27cc08d33753b9d578b5be6ffea4dd8dbf26bdad9c91c6e9382c739fc7c6488"
+      },
+      {
+        "path": "development/runtime/phase_bridge.py",
+        "prior_sha256": null,
+        "sha256": "0bfc3e6ff53e8093d0092515d5fd9ade39403c7ca07cc41ba8c7f258d2a8458d"
+      },
+      {
+        "path": "development/runtime/resident_model.py",
+        "prior_sha256": "a9c738e2dd2f2658ea5caf9914b9a0dadf83da4797d41eca6b5a672f534f1147",
+        "sha256": "de48d67bc312b556c8e88db316edb87b7168374ce0e3c1440e833c05a7360a11"
+      },
+      {
+        "path": "development/runtime/resident_review.py",
+        "prior_sha256": "54ad4eac0f2fd8ade418a776bd029add679f9d9911907b443eaa84e40b987204",
+        "sha256": "8aead54b068e42ddc21e9455897127270bf43ab706cab5aac5f84905d177e233"
+      },
+      {
+        "path": "development/runtime/resident_vae_ab.py",
+        "prior_sha256": null,
+        "sha256": "d926f17ede8bde0a27e3df74dd62f20437f6af73de47718b890aa49bf696c7fd"
+      }
+    ],
+    "model_process_limit_seconds": 660,
+    "outer_frozen_supervisor_limit_seconds": 1100,
+    "schedule": [
+      "sync_warmup",
+      "phase_warmup",
+      "sync",
+      "phase",
+      "phase",
+      "sync",
+      "sync",
+      "phase"
+    ]
+  },
+  "v42_comparison": {
+    "parent_project_sha256": "8a5953c33f7c3aee4f6643fae785ccba87cfd837a6f00c40c3dd1d7afd34fedd",
+    "device_objects_changed": false,
+    "build_proof_sha256": "a5b2b0ed2e52677f32e4bede1e52ecaab94da1868393b24c5749b8b0d9c9f8ac",
+    "host_adapter_name": "libminimax_silu_torch_stream_v42.so",
+    "host_adapter_sha256": "249ae9c78146f1a9ea58ab075fde5dfb282ca8df997073cb0b7686a3c7b845ed",
+    "cases": 12,
+    "h3_calls": 108,
+    "mha_launches": 44928,
+    "change_paths": [
+      "build_provenance/local_build_report.json",
+      "build_provenance/torch_stream_launch.cpp",
+      "development/multicase/materialize.py",
+      "development/multicase/tile64_materialize.py",
+      "development/runtime/decode_phase_contract.py",
+      "development/runtime/libminimax_silu_torch_stream_v42.so",
+      "development/runtime/model_wrapper.py",
+      "development/runtime/resident_review.py",
+      "development/runtime/resident_vae_ab.py",
+      "development/runtime/torch_stream_silu.py"
+    ],
+    "official_evaluation_modified": false
+  },
+  "v43_comparison": {
+    "parent_project_sha256": "fad6f2aa46fce96ffef1ea54895f4f63e5a8d8c31e32b0f80aa0f02c5a1c2113",
+    "stream_policies": [
+      "fresh",
+      "reuse"
+    ],
+    "case_count_per_arm": 5,
+    "device_objects_changed": false,
+    "host_adapter_sha256": "249ae9c78146f1a9ea58ab075fde5dfb282ca8df997073cb0b7686a3c7b845ed",
+    "official_evaluation_modified": false,
+    "change_paths": [
+      "development/runtime/model_wrapper.py",
+      "development/runtime/resident_model.py",
+      "development/runtime/resident_review.py",
+      "development/runtime/resident_vae_ab.py",
+      "development/runtime/torch_stream_silu.py"
+    ]
+  },
+  "v44_comparison": {
+    "parent_project_sha256": "c6ab82348c600f3da0f53771344fd2f81af58643d8b61aabc3ac06c4525eb229",
+    "stream_policies": [
+      "reuse",
+      "sync"
+    ],
+    "case_count_per_arm": 5,
+    "device_objects_changed": false,
+    "host_adapter_sha256": "249ae9c78146f1a9ea58ab075fde5dfb282ca8df997073cb0b7686a3c7b845ed",
+    "official_evaluation_modified": false,
+    "change_paths": [
+      "development/runtime/resident_review.py",
+      "development/runtime/resident_vae_ab.py"
+    ]
+  },
+  "v56_comparison": {
+    "parent_project_sha256": "808594f49560c552e8bb81d1873994bd872e82c7f431b34c12ad704d03841cbf",
+    "component_project_sha256": "d3ed47a2cf8e3a88443c8f235d5d07547acdff9f83fc4da723932a55c04e819f",
+    "modes": [
+      "baseline",
+      "fused"
+    ],
+    "case_count_per_arm": 4,
+    "model_extension_sha256": "068cd1087202cef634430dc5fcbb0ae9211e93493525d2be6f8df6c311f672ed",
+    "kernel_sha256": {
+      "adaln": "dfcfedd8cad10a45403ed2e990e7ea4c679f0ea13a919e2319e0c9e9f0de93de",
+      "gated_residual": "d725f9930588f6fcf308f676665c24f6cad107f8459b0dec57ba4cdc935ba843"
+    },
+    "same_model_extension_in_both_arms": true,
+    "video_vae_mode": "sync",
+    "official_evaluation_modified": false
+  }
+}

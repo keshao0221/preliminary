@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "release_tag": "final-v1",
+  "archive": {
+    "name": "final_dependencies.zip",
+    "bytes": 450755848,
+    "sha256": "ffab8fb02b7c88ed9b66077b836b1758cbebad013776c3574b7c71bed1b4b934",
+    "path": "environment/final_dependencies.zip"
+  },
+  "files": [
+    {
+      "path": "dependencies/build/build_tools.zip",
+      "bytes": 2709347,
+      "sha256": "7583e972c492b7cdc8472dc1d2bfa6140b817e537c1b7dfca9163e86e22b932e"
+    },
+    {
+      "path": "dependencies/build/ninetoothed_toolchain.zip",
+      "bytes": 123802332,
+      "sha256": "0b23157d4aacdbc1fd787b311299c87d70f5b0852966a01dcaa6d7b2e63a7881"
+    },
+    {
+      "path": "dependencies/build/openmp_recipe.lua",
+      "bytes": 5008,
+      "sha256": "d302e401ec2f838cfe00c72ffa7894ef1a8ff25007516e488b68fe4cc6a20dc5"
+    },
+    {
+      "path": "dependencies/build/python_cp311.zip",
+      "bytes": 95819493,
+      "sha256": "d85ce71997436723fc31e721cabdbfb2bb58e306ece731cec22ef452bc3f7fef"
+    },
+    {
+      "path": "dependencies/metrics/imageio-2.37.0-py3-none-any.whl",
+      "bytes": 315796,
+      "sha256": "11efa15b87bc7871b61590326b2d635439acc321cf7f8ce996f812543ce10eed"
+    },
+    {
+      "path": "dependencies/metrics/lazy_loader-0.4-py3-none-any.whl",
+      "bytes": 12097,
+      "sha256": "342aa8e14d543a154047afb4ba8ef17f5563baad3fc610d7b15b213b0f119efc"
+    },
+    {
+      "path": "dependencies/metrics/networkx-3.4.2-py3-none-any.whl",
+      "bytes": 1723263,
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    {
+      "path": "dependencies/metrics/scikit_image-0.25.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 14785376,
+      "sha256": "24cc986e1f4187a12aa319f777b36008764e856e5013666a4a83f8df083c2641"
+    },
+    {
+      "path": "dependencies/metrics/scipy-1.11.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 36402732,
+      "sha256": "530f9ad26440e85766509dbf78edcfe13ffd0ab7fec2560ee5c36ff74d6269ff"
+    },
+    {
+      "path": "dependencies/metrics/tifffile-2025.6.11-py3-none-any.whl",
+      "bytes": 230800,
+      "sha256": "32effb78b10b3a283eb92d4ebf844ae7e93e151458b0412f38518b4e6d2d7542"
+    },
+    {
+      "path": "dependencies/runtime/minimax_h3_order_integration_v1.zip",
+      "bytes": 2093185,
+      "sha256": "11deff8ad018c350b511ec0821457a59e94dd5a982ff0384fb36cb35722a133d"
+    },
+    {
+      "path": "dependencies/runtime/minimax_h3_portable_v1.zip",
+      "bytes": 110893566,
+      "sha256": "c5aa13d94a918a348be9df9154acdd2ad250656156c0d4f2289c519363577946"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_cast_gfx936_v1.zip",
+      "bytes": 9304937,
+      "sha256": "18544b574bb8d07b26ca2d1f495fee38f4e28c541bddd0c94a64596e64acff68"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_h3_rotary_gfx936_v1.zip",
+      "bytes": 9099890,
+      "sha256": "f7f841fb7029e0df4b4017a1ed0f8463c8410af84b57a1bd052ac3b38fc85ad1"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_mha_gfx936_v1.zip",
+      "bytes": 8629199,
+      "sha256": "431f865a0b0331f953c66f57531f5a52edb602236cc6b44d765f9de63101685b"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_mrope_gfx936_v1.zip",
+      "bytes": 8336626,
+      "sha256": "0574247d2ee6df3591065539a080ca3aae530b40228248bf17345753097116e9"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_rms_norm_gfx936_v2.zip",
+      "bytes": 9325993,
+      "sha256": "2667c93e873374ed5a70258d1bdfa57a78b8340047864e58878d7f902fe9e799"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_silu_gfx936_v1.zip",
+      "bytes": 8528103,
+      "sha256": "771af6e2f611f2ff5b69600bb0691dfdac62fe787020544b26d09a4be8af4ba9"
+    },
+    {
+      "path": "dependencies/runtime/minimax_ninetoothed_swiglu_gfx936_v1.zip",
+      "bytes": 8734479,
+      "sha256": "6379fb417d98a619625ae0d9e9a88bde24a37163f38778379d40472f3430b103"
+    }
+  ],
+  "note": "Optional build dependency attachment; not required by the platform run. Restores the pinned build tools, Python 3.11 wheelhouse, NineToothed toolchain and runtime dependency archives."
+}

@@ -1,91 +1,11 @@
 {
-  "schema": 1,
-  "purpose": "Dependencies for source compilation and source-built execution",
-  "original_environment_sha256": "49c78cbcafb7c6d4bf639c77b1b737da833221b80c2c630635b574494b919a33",
-  "archives": {
-    "runtime.tar.xz": {
-      "bytes": 63811288,
-      "sha256": "b5380f08207b3274a08c3006c2bcbde790982b6c4899fa9018add265a5a9e913"
-    },
-    "build.tar.xz": {
-      "bytes": 67685928,
-      "sha256": "b83f0767217e0fdcea19ce42af27bcccc680f3f01e953318843637783cc78797"
-    }
+  "schema_version": 1,
+  "archive": {
+    "name": "final_dependencies.zip",
+    "bytes": 450755848,
+    "sha256": "ffab8fb02b7c88ed9b66077b836b1758cbebad013776c3574b7c71bed1b4b934"
   },
-  "runtime_payload_sha256": "b5380f08207b3274a08c3006c2bcbde790982b6c4899fa9018add265a5a9e913",
-  "build_payload_sha256": "b83f0767217e0fdcea19ce42af27bcccc680f3f01e953318843637783cc78797",
-  "files": 3510,
-  "unpacked_bytes": 297730978,
-  "runtime_packages": [
-    {
-      "name": "accelerate",
-      "version": "1.14.0"
-    },
-    {
-      "name": "av",
-      "version": "16.1.0"
-    },
-    {
-      "name": "diffusers",
-      "version": "0.40.0.dev0"
-    },
-    {
-      "name": "httpcore",
-      "version": "1.0.9"
-    },
-    {
-      "name": "httpx",
-      "version": "0.28.1"
-    },
-    {
-      "name": "janus",
-      "version": "2.0.0"
-    },
-    {
-      "name": "markdown-it-py",
-      "version": "4.2.0"
-    },
-    {
-      "name": "mdurl",
-      "version": "0.1.2"
-    },
-    {
-      "name": "rich",
-      "version": "15.0.0"
-    },
-    {
-      "name": "shellingham",
-      "version": "1.5.4"
-    },
-    {
-      "name": "typer",
-      "version": "0.27.3"
-    },
-    {
-      "name": "xxhash",
-      "version": "4.0.2"
-    }
-  ],
-  "build_packages": [
-    {
-      "name": "triton",
-      "version": "3.5.1+das.opt1.dtk2604.torch290"
-    },
-    {
-      "name": "ninetoothed",
-      "version": "0.26.0"
-    }
-  ],
-  "project_framework_extensions_included": false,
-  "project_native_libraries_included": false,
-  "project_hsaco_kernels_included": false,
-  "third_party_compiler_binaries_included": true,
-  "note": "Build toolchain and third-party libraries are dependencies; all project framework/operator outputs must be built from submitted source.",
-  "archive_hardlinks_materialized": true,
-  "compiler_dependency_file_bytes_changed": false,
-  "official_base_image_included": false,
-  "model_weights_included": false,
-  "project_precompiled_artifacts_included": false,
-  "environment_mode": "missing_third_party_dependencies_only",
-  "previous_precompiled_environment_replaced": true
+  "files": 19,
+  "purpose": "Offline build and runtime dependency archive; model weights and project binaries are not included.",
+  "restore_command": "python3.11 prepare_dependencies.py --archive environment/final_dependencies.zip"
 }
