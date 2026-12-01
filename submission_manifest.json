@@ -78,8 +78,8 @@
     },
     {
       "path": "config/runtime_identity.json",
-      "bytes": 1019,
-      "sha256": "83f59a9440d7431404cec1022b95fbd173026c3e552ef02db8942b9f24c7e6ed"
+      "bytes": 1072,
+      "sha256": "506e8ed1df6e6b459644c1c479290171d05d389bbfb419bc46d79c66eaf6a26d"
     },
     {
       "path": "dependencies/build/build_tools.zip",
@@ -123,13 +123,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 8928,
-      "sha256": "13d37efc0b3134602a51e606d05c69e99526cf0232a9f1ab0c1db221fc3da096"
+      "bytes": 8786,
+      "sha256": "8fad54c2a941b1e9c86b661cdc64eda9a630cd490660687d1c3d91b5c59fd57a"
     },
     {
       "path": "reproduce.sh",
-      "bytes": 2464,
-      "sha256": "dc56ad72336feac0592375d6780fca7840982c6741ba132855dbf5984530d768"
+      "bytes": 2564,
+      "sha256": "2cbe37aa0aa4fb5f6b50ae42fba1f79623684e86f5107093f014ba6e8e853589"
     },
     {
       "path": "review_result.py",
@@ -138,8 +138,8 @@
     },
     {
       "path": "run.py",
-      "bytes": 71638,
-      "sha256": "137bc4a5a67b6537067bfad2401c5274ecd920c250cc28efb15ac4e34b25c43a"
+      "bytes": 73015,
+      "sha256": "dff1a71c5cfbcd99864c4c3aadbb9680dcce6ae8fd245db2079bcf061c1a4fbd"
     },
     {
       "path": "runtime/minimax_h3_portable_v1.zip",
@@ -601,8 +601,8 @@
   "manifest_scope": "all tracked repository files except submission_manifest.json",
   "entrypoint": "run.py",
   "script_roles": {
-    "reproduce.sh": "one-command local reproduction",
-    "run.py": "platform runtime entry",
+    "reproduce.sh": "default precompiled reproduction; BUILD=1 enables local build",
+    "run.py": "platform runtime entry with split-ZIP reassembly",
     "build.py": "local offline build only",
     "verify.py": "local integrity verification only",
     "prepare_dependencies.py": "local build-dependency restore only",

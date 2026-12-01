@@ -484,7 +484,7 @@ def input_locations(env_root, explicit):
     return list(dict.fromkeys(candidates + below_root)), errors
 
 
-def find_upload(locations, name, expected_bytes, expected_sha):
+def find_upload(locations, name, expected_bytes, expected_sha, split_cache=None):
     attempts = []
     for root in locations:
         path = root / name
@@ -492,21 +492,42 @@ def find_upload(locations, name, expected_bytes, expected_sha):
             info = path.stat()
             if not stat.S_ISREG(info.st_mode) or info.st_size != expected_bytes:
                 attempts.append(dict(path=str(path), status="WRONG_TYPE_OR_SIZE", bytes=info.st_size))
-                continue
-            if file_sha(path) == expected_sha:
+            elif file_sha(path) == expected_sha:
                 return dict(status="SHA256_VERIFIED", path=str(path), sha256=expected_sha, rejected=attempts)
-            attempts.append(dict(path=str(path), status="WRONG_SHA256"))
+            else:
+                attempts.append(dict(path=str(path), status="WRONG_SHA256"))
         except FileNotFoundError:
-            continue
+            pass
         except OSError as error:
             attempts.append(dict(path=str(path), status="READ_ERROR", error=repr(error)))
+        parts = sorted(root.glob(name + ".part[0-9][0-9][0-9]"))
+        if parts:
+            total = sum(part.stat().st_size for part in parts)
+            if total != expected_bytes:
+                attempts.append(dict(path=str(root), status="SPLIT_WRONG_SIZE", parts=len(parts), bytes=total))
+                continue
+            if split_cache is None:
+                attempts.append(dict(path=str(root), status="SPLIT_CACHE_NOT_CONFIGURED", parts=len(parts)))
+                continue
+            split_cache.mkdir(parents=True, exist_ok=True)
+            joined = split_cache / name
+            if not joined.is_file() or joined.stat().st_size != expected_bytes or file_sha(joined) != expected_sha:
+                with joined.open("wb") as output:
+                    for part in parts:
+                        with part.open("rb") as source:
+                            shutil.copyfileobj(source, output, length=1024**2)
+            if joined.stat().st_size == expected_bytes and file_sha(joined) == expected_sha:
+                return dict(status="SPLIT_REASSEMBLED_SHA256_VERIFIED", path=str(joined),
+                            sha256=expected_sha, parts=len(parts), rejected=attempts)
+            attempts.append(dict(path=str(joined), status="SPLIT_REASSEMBLED_WRONG_SHA256"))
     return dict(status="NO_MATCHING_READABLE_UPLOAD", rejected=attempts)
 
 
 def locate_inputs(env_root, directory, explicit):
     locations, errors = input_locations(env_root, explicit)
-    project = find_upload(locations, BUNDLE_NAME, 69807466, BUNDLE_SHA)
-    portable = find_upload(locations, ENV_BUNDLE_NAME, 110893566, ENV_BUNDLE_SHA)
+    split_cache = env_root / "split_inputs"
+    project = find_upload(locations, BUNDLE_NAME, 69807466, BUNDLE_SHA, split_cache)
+    portable = find_upload(locations, ENV_BUNDLE_NAME, 110893566, ENV_BUNDLE_SHA, split_cache)
     summary = dict(afs_root=str(env_root), checked_directory_count=len(locations), project=project, environment=portable)
     save(directory / "uploaded_inputs.json", dict(summary, checked_directories=list(map(str, locations)), scan_errors=errors))
     print("H3_RESIDENT_V56_UPLOADS", json.dumps(summary, separators=(",", ":")), flush=True)

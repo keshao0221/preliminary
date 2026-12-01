@@ -10,8 +10,8 @@
 
 | 路径 | 用途 |
 | --- | --- |
-| `reproduce.sh` | 一键复现：依赖校验、可选源码构建、平台输入、运行、结果复核和官方比较 |
-| `run.py` | 平台唯一运行入口；校验两份 ZIP 与首帧后执行 8 卡 FL2VA。内容来自已实测 V2 入口，文件名统一为 `run.py` |
+| `reproduce.sh` | 一键预编译复现：完整性校验、平台输入、运行、结果复核和官方比较；`BUILD=1` 时再执行源码构建 |
+| `run.py` | 平台唯一运行入口；支持原 ZIP 或拆分 ZIP 重组成相同 SHA256 后执行 8 卡 FL2VA。基于已实测 V2 入口增加拆包重组逻辑 |
 | `build.py` | 初赛式本地离线构建入口：`prepare`/`native`/`operators`/`v56`/`all`。平台不执行 |
 | `verify.py` | 本地交付完整性校验：`submission_manifest.json`、三个 ZIP 的内部清单和 SHA256；不运行 GPU |
 | `prepare_dependencies.py` | 从仓库内 `environment/final_dependencies.zip` 恢复初赛式离线构建依赖；不联网 |
@@ -46,12 +46,7 @@
    git lfs install
    git lfs pull
    ```
-3. 恢复初赛式离线构建依赖（仅本地构建需要，平台运行不执行）；依赖包已在仓库 `environment/` 内：
-   ```bash
-   python3.11 prepare_dependencies.py --archive environment/final_dependencies.zip
-   python3.11 prepare_dependencies.py --check
-   ```
-4. 也可以直接执行一键脚本：
+3. 直接执行一键预编译脚本：
    ```bash
    bash reproduce.sh
    ```
@@ -87,15 +82,17 @@
 python3.11 verify.py --output work/integrity.json
 ```
 
-该命令只读文件和 ZIP，不启动模型。`--quick` 只核对 `submission_manifest.json`。也可以先检查准备用输入的身份：
+该命令只读文件和 ZIP，不启动模型。`--quick` 只核对 `submission_manifest.json`。源码构建依赖可用 `python3.11 prepare_dependencies.py --check` 单独检查。
+
+## 本地离线构建（可选）
+
+平台运行不需要执行构建；默认 `bash reproduce.sh` 不编译。需要本地源码构建时：
 
 ```bash
-python3.11 prepare_dependencies.py --check
+BUILD=1 bash reproduce.sh
 ```
 
-## 本地离线构建
-
-平台运行不需要执行构建。构建流程与初赛一致，使用 `prepare`、`native`、`operators`、`v56`、`all` 阶段：
+或单独执行初赛式阶段（`prepare`、`native`、`operators`、`v56`、`all`）：
 
 ```bash
 python3.11 build.py --workdir work/build --stage all --jobs 2
